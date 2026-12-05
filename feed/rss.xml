@@ -4,12 +4,14 @@
     <title>山旅と AR と一人旅と</title>
     <link>https://kagura2718.github.io/</link>
     <description>登山,生活,PokémonGo,Ingress,時事,日常,スポーツ,ランニング,自転車,ゲーム,位置ゲーム,ネットwatch,炎上,北陸,雪国</description>
-    <dc:date>2026-12-05T13:27:01.27Z</dc:date>
+    <dc:date>2026-12-05T16:00:50.84Z</dc:date>
     <dc:language>ja</dc:language>
     <items>
       <rdf:Seq>
-        <rdf:li rdf:resource="https://kagura2718.github.io/Gitwee/timeline/2026/12/05#ye8BjO-4PQ"/>
+        <rdf:li rdf:resource="https://kagura2718.github.io/Diary/essay/2026/2026-12-05.htm"/>
+          <rdf:li rdf:resource="https://kagura2718.github.io/Gitwee/timeline/2026/12/05#ye8BjO-4PQ"/>
           <rdf:li rdf:resource="https://kagura2718.github.io/Gitwee/timeline/2026/12/05#oM6N4ltRD5"/>
+          <rdf:li rdf:resource="https://kagura2718.github.io/Gitwee/timeline/2026/12/05#Cw5LoWt5Iw"/>
           <rdf:li rdf:resource="https://kagura2718.github.io/Gitwee/timeline/2026/12/04#--ij_CEdEz"/>
           <rdf:li rdf:resource="https://kagura2718.github.io/Gitwee/timeline/2026/12/04#wH5tYKcgxA"/>
           <rdf:li rdf:resource="https://kagura2718.github.io/Gitwee/timeline/2026/12/04#wszfdy1se7"/>
@@ -26,18 +28,24 @@
           <rdf:li rdf:resource="https://kagura2718.github.io/Gitwee/timeline/2026/12/03#fMp5gAuyWz"/>
           <rdf:li rdf:resource="https://kagura2718.github.io/Gitwee/timeline/2026/12/01#ac3R4YIfci"/>
           <rdf:li rdf:resource="https://kagura2718.github.io/Gitwee/timeline/2026/12/03#eevgy7v4D4"/>
-          <rdf:li rdf:resource="https://kagura2718.github.io/Gitwee/timeline/2026/12/03#FYpJYYiPqt"/>
-          <rdf:li rdf:resource="https://kagura2718.github.io/Gitwee/timeline/2026/12/03#C9Imh0iGI_"/>
         </rdf:Seq>
     </items>
   </channel>
-  <item rdf:about="https://kagura2718.github.io/Gitwee/timeline/2026/12/05#ye8BjO-4PQ">
+  <item rdf:about="https://kagura2718.github.io/Diary/essay/2026/2026-12-05.htm">
+      <title>[ポケモンgo] [生活] [金沢] 2026-12-05 お散歩金沢</title>
+      <link>https://kagura2718.github.io/Diary/essay/2026/2026-12-05.htm</link>
+      <description>
+        <![CDATA[日記,随筆,簡約版,ポケモンgo,生活,金沢,ポケモンgo,生活,金沢]]></description>
+      <dc:creator>e神楽 &lt;kagura2718@gmail.com&gt;</dc:creator>
+      <dc:date>2026-12-05T16:00:50.84Z</dc:date>
+    </item>
+    <item rdf:about="https://kagura2718.github.io/Gitwee/timeline/2026/12/05#ye8BjO-4PQ">
       <title>[登山] [生活] [宝達山] 2026-12-05 やや黄色い  本日の登頂  宝達山で行方不明者がいるらしい。まだ公式発表はされてなさそうなの ...</title>
       <link>https://kagura2718.github.io/Gitwee/timeline/2026/12/05#ye8BjO-4PQ</link>
       <description>
         <![CDATA[日記,つぶやき,雑記帳,登山,生活,宝達山,登山,生活,宝達山]]></description>
       <dc:creator>e神楽 &lt;kagura2718@gmail.com&gt;</dc:creator>
-      <dc:date>2026-12-05T13:27:01.27Z</dc:date>
+      <dc:date>2026-12-05T16:00:50.84Z</dc:date>
     </item>
     <item rdf:about="https://kagura2718.github.io/Gitwee/timeline/2026/12/05#oM6N4ltRD5">
       <title>[食事] [Web] 2026-12-05 美味そうだのぉ… </title>
@@ -46,6 +54,14 @@
         <![CDATA[日記,つぶやき,雑記帳,食事,Web,食事,Web]]></description>
       <dc:creator>e神楽 &lt;kagura2718@gmail.com&gt;</dc:creator>
       <dc:date>2026-12-05T13:13:30.00Z</dc:date>
+    </item>
+    <item rdf:about="https://kagura2718.github.io/Gitwee/timeline/2026/12/05#Cw5LoWt5Iw">
+      <title>[モンハンNow] 2026-12-05 武器強化の儀 桜レイア 大刀     プケ亜種 ライボ    </title>
+      <link>https://kagura2718.github.io/Gitwee/timeline/2026/12/05#Cw5LoWt5Iw</link>
+      <description>
+        <![CDATA[日記,つぶやき,雑記帳,モンハンNow,モンハンNow]]></description>
+      <dc:creator>e神楽 &lt;kagura2718@gmail.com&gt;</dc:creator>
+      <dc:date>2026-12-04T23:33:40.00Z</dc:date>
     </item>
     <item rdf:about="https://kagura2718.github.io/Gitwee/timeline/2026/12/04#--ij_CEdEz">
       <title>[登山] [Web] 2026-12-04 ヤマケイが新しいコンテンツを産み出したのか。基本的に百名山とか気にしないようにしてるけど、こ ...</title>
@@ -174,21 +190,5 @@
         <![CDATA[日記,つぶやき,雑記帳,料理,料理]]></description>
       <dc:creator>e神楽 &lt;kagura2718@gmail.com&gt;</dc:creator>
       <dc:date>2026-12-03T05:30:15.00Z</dc:date>
-    </item>
-    <item rdf:about="https://kagura2718.github.io/Gitwee/timeline/2026/12/03#FYpJYYiPqt">
-      <title>[Web] [炎上] [金沢] [北陸] [関東] 2026-12-03 なんかちょっと燃えてるのは、出火地点はこれかね。 64 歳ね… twitter なんて悪意の ...</title>
-      <link>https://kagura2718.github.io/Gitwee/timeline/2026/12/03#FYpJYYiPqt</link>
-      <description>
-        <![CDATA[日記,つぶやき,雑記帳,Web,炎上,金沢,北陸,関東,Web,炎上,金沢,北陸,関東]]></description>
-      <dc:creator>e神楽 &lt;kagura2718@gmail.com&gt;</dc:creator>
-      <dc:date>2026-12-03T03:17:11.00Z</dc:date>
-    </item>
-    <item rdf:about="https://kagura2718.github.io/Gitwee/timeline/2026/12/03#C9Imh0iGI_">
-      <title>[Web] [時事] [炎上] 2026-12-03 石川県内灘出身のレイピスト  「北川健太郎」だけど、どうやら検事業界で全力サポートしているら ...</title>
-      <link>https://kagura2718.github.io/Gitwee/timeline/2026/12/03#C9Imh0iGI_</link>
-      <description>
-        <![CDATA[日記,つぶやき,雑記帳,Web,時事,炎上,Web,時事,炎上]]></description>
-      <dc:creator>e神楽 &lt;kagura2718@gmail.com&gt;</dc:creator>
-      <dc:date>2026-12-03T02:59:52.00Z</dc:date>
     </item>
   </rdf:RDF>
