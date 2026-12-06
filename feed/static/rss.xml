@@ -4,11 +4,12 @@
     <title>山旅と AR と一人旅と</title>
     <link>https://kagura2718.github.io/</link>
     <description>登山,生活,PokémonGo,Ingress,時事,日常,スポーツ,ランニング,自転車,ゲーム,位置ゲーム,ネットwatch,炎上,北陸,雪国</description>
-    <dc:date>2026-12-06T13:32:45.86Z</dc:date>
+    <dc:date>2026-12-06T14:45:30.37Z</dc:date>
     <dc:language>ja</dc:language>
     <items>
       <rdf:Seq>
         <rdf:li rdf:resource="https://kagura2718.github.io/Gitwee/jump/Ku/Ku17LU6i3H.htm"/>
+        <rdf:li rdf:resource="https://kagura2718.github.io/Gitwee/jump/IJ/IJ-7qKn3tV.htm"/>
         <rdf:li rdf:resource="https://kagura2718.github.io/Gitwee/jump/Jf/JfqTTXZlYD.htm"/>
         <rdf:li rdf:resource="https://kagura2718.github.io/Gitwee/jump/Km/KmofSMd8lk.htm"/>
         <rdf:li rdf:resource="https://kagura2718.github.io/Gitwee/jump/jY/jYLkEWAj-K.htm"/>
@@ -27,7 +28,6 @@
         <rdf:li rdf:resource="https://kagura2718.github.io/Gitwee/jump/h-/h-y4C3gdDr.htm"/>
         <rdf:li rdf:resource="https://kagura2718.github.io/Gitwee/jump/3H/3HvN5024dg.htm"/>
         <rdf:li rdf:resource="https://kagura2718.github.io/Gitwee/jump/am/am2JNgeuId.htm"/>
-        <rdf:li rdf:resource="https://kagura2718.github.io/Gitwee/jump/zL/zL9QmlHDXM.htm"/>
       </rdf:Seq>
     </items>
   </channel>
@@ -38,6 +38,14 @@
         日記,随筆,簡約版,ポケモンgo,生活,金沢,ポケモンgo,生活,金沢</description>
     <dc:creator>e神楽 &lt;kagura2718@gmail.com&gt;</dc:creator>
     <dc:date>2026-12-05T21:12:57.00Z</dc:date>
+  </item>
+  <item rdf:about="https://kagura2718.github.io/Gitwee/jump/IJ/IJ-7qKn3tV.htm">
+    <title>[Web] [音楽] 2026-12-06 ストレートパーマにした？そして、歌ってるのはよく見るけど、喋ってるの、あんまり見たことなかっ ...</title>
+    <link>https://kagura2718.github.io/Gitwee/jump/IJ/IJ-7qKn3tV.htm</link>
+    <description>
+        日記,つぶやき,雑記帳,Web,音楽,Web,音楽</description>
+    <dc:creator>e神楽 &lt;kagura2718@gmail.com&gt;</dc:creator>
+    <dc:date>2026-12-06T14:45:30.37Z</dc:date>
   </item>
   <item rdf:about="https://kagura2718.github.io/Gitwee/jump/Jf/JfqTTXZlYD.htm">
     <title>[ポケモンgo] 2026-12-06 またバグってたらしい 😂 アホだ 😂 </title>
@@ -182,13 +190,5 @@
         日記,つぶやき,雑記帳,長野,長野</description>
     <dc:creator>e神楽 &lt;kagura2718@gmail.com&gt;</dc:creator>
     <dc:date>2026-12-03T12:03:33.00Z</dc:date>
-  </item>
-  <item rdf:about="https://kagura2718.github.io/Gitwee/jump/zL/zL9QmlHDXM.htm">
-    <title>[食事] 2026-12-03 食べログのラーメン百名店に福井県から1店舗　石川、富山、滋賀は | 経済 | 福井のニュース ...</title>
-    <link>https://kagura2718.github.io/Gitwee/jump/zL/zL9QmlHDXM.htm</link>
-    <description>
-        日記,つぶやき,雑記帳,食事,食事</description>
-    <dc:creator>e神楽 &lt;kagura2718@gmail.com&gt;</dc:creator>
-    <dc:date>2026-12-03T07:19:20.00Z</dc:date>
   </item>
 </rdf:RDF>

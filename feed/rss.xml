@@ -4,11 +4,12 @@
     <title>山旅と AR と一人旅と</title>
     <link>https://kagura2718.github.io/</link>
     <description>登山,生活,PokémonGo,Ingress,時事,日常,スポーツ,ランニング,自転車,ゲーム,位置ゲーム,ネットwatch,炎上,北陸,雪国</description>
-    <dc:date>2026-12-06T13:32:45.86Z</dc:date>
+    <dc:date>2026-12-06T14:45:30.37Z</dc:date>
     <dc:language>ja</dc:language>
     <items>
       <rdf:Seq>
         <rdf:li rdf:resource="https://kagura2718.github.io/Diary/essay/2026/2026-12-05.htm"/>
+          <rdf:li rdf:resource="https://kagura2718.github.io/Gitwee/timeline/2026/12/06#mlNEDLyVBc"/>
           <rdf:li rdf:resource="https://kagura2718.github.io/Gitwee/timeline/2026/12/06#EIwnWVQDz7"/>
           <rdf:li rdf:resource="https://kagura2718.github.io/Gitwee/timeline/2026/12/05#ye8BjO-4PQ"/>
           <rdf:li rdf:resource="https://kagura2718.github.io/Gitwee/timeline/2026/12/05#oM6N4ltRD5"/>
@@ -27,7 +28,6 @@
           <rdf:li rdf:resource="https://kagura2718.github.io/Gitwee/timeline/2026/12/03#UHKcLfRPvt"/>
           <rdf:li rdf:resource="https://kagura2718.github.io/Gitwee/timeline/2026/12/02#vL9Sd6slJ6"/>
           <rdf:li rdf:resource="https://kagura2718.github.io/Gitwee/timeline/2026/12/03#YFEsmw7NUH"/>
-          <rdf:li rdf:resource="https://kagura2718.github.io/Gitwee/timeline/2026/12/03#fMp5gAuyWz"/>
         </rdf:Seq>
     </items>
   </channel>
@@ -38,6 +38,14 @@
         <![CDATA[日記,随筆,簡約版,ポケモンgo,生活,金沢,ポケモンgo,生活,金沢]]></description>
       <dc:creator>e神楽 &lt;kagura2718@gmail.com&gt;</dc:creator>
       <dc:date>2026-12-05T21:12:57.00Z</dc:date>
+    </item>
+    <item rdf:about="https://kagura2718.github.io/Gitwee/timeline/2026/12/06#mlNEDLyVBc">
+      <title>[Web] [音楽] 2026-12-06 ストレートパーマにした？そして、歌ってるのはよく見るけど、喋ってるの、あんまり見たことなかっ ...</title>
+      <link>https://kagura2718.github.io/Gitwee/timeline/2026/12/06#mlNEDLyVBc</link>
+      <description>
+        <![CDATA[日記,つぶやき,雑記帳,Web,音楽,Web,音楽]]></description>
+      <dc:creator>e神楽 &lt;kagura2718@gmail.com&gt;</dc:creator>
+      <dc:date>2026-12-06T14:45:30.37Z</dc:date>
     </item>
     <item rdf:about="https://kagura2718.github.io/Gitwee/timeline/2026/12/06#EIwnWVQDz7">
       <title>[ポケモンgo] 2026-12-06 またバグってたらしい 😂 アホだ 😂 </title>
@@ -182,13 +190,5 @@
         <![CDATA[日記,つぶやき,雑記帳,長野,長野]]></description>
       <dc:creator>e神楽 &lt;kagura2718@gmail.com&gt;</dc:creator>
       <dc:date>2026-12-03T12:03:33.00Z</dc:date>
-    </item>
-    <item rdf:about="https://kagura2718.github.io/Gitwee/timeline/2026/12/03#fMp5gAuyWz">
-      <title>[食事] 2026-12-03 食べログのラーメン百名店に福井県から1店舗　石川、富山、滋賀は | 経済 | 福井のニュース ...</title>
-      <link>https://kagura2718.github.io/Gitwee/timeline/2026/12/03#fMp5gAuyWz</link>
-      <description>
-        <![CDATA[日記,つぶやき,雑記帳,食事,食事]]></description>
-      <dc:creator>e神楽 &lt;kagura2718@gmail.com&gt;</dc:creator>
-      <dc:date>2026-12-03T07:19:20.00Z</dc:date>
     </item>
   </rdf:RDF>
