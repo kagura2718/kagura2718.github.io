@@ -4,11 +4,13 @@
     <title>山旅と AR と一人旅と</title>
     <link>https://kagura2718.github.io/</link>
     <description>登山,生活,PokémonGo,Ingress,時事,日常,スポーツ,ランニング,自転車,ゲーム,位置ゲーム,ネットwatch,炎上,北陸,雪国</description>
-    <dc:date>2026-12-09T08:08:26.36Z</dc:date>
+    <dc:date>2026-12-09T13:11:28.69Z</dc:date>
     <dc:language>ja</dc:language>
     <items>
       <rdf:Seq>
-        <rdf:li rdf:resource="https://kagura2718.github.io/Gitwee/timeline/2026/12/09#P129867ifF"/>
+        <rdf:li rdf:resource="https://kagura2718.github.io/Gitwee/timeline/2026/12/09#pE7KMsKL7K"/>
+          <rdf:li rdf:resource="https://kagura2718.github.io/Gitwee/timeline/2026/12/09#P129867ifF"/>
+          <rdf:li rdf:resource="https://kagura2718.github.io/Gitwee/timeline/2026/12/09#pYtwptPh7t"/>
           <rdf:li rdf:resource="https://kagura2718.github.io/Gitwee/timeline/2026/12/09#JgCfyyvb0n"/>
           <rdf:li rdf:resource="https://kagura2718.github.io/Gitwee/timeline/2026/12/09#3WaqCKprrO"/>
           <rdf:li rdf:resource="https://kagura2718.github.io/Gitwee/timeline/2026/12/08#I1LFjGnEx7"/>
@@ -26,18 +28,32 @@
           <rdf:li rdf:resource="https://kagura2718.github.io/Gitwee/timeline/2026/12/05#oM6N4ltRD5"/>
           <rdf:li rdf:resource="https://kagura2718.github.io/Gitwee/timeline/2026/12/06#ebp303QLgj"/>
           <rdf:li rdf:resource="https://kagura2718.github.io/Gitwee/timeline/2026/12/05#Cw5LoWt5Iw"/>
-          <rdf:li rdf:resource="https://kagura2718.github.io/Gitwee/timeline/2026/12/04#--ij_CEdEz"/>
-          <rdf:li rdf:resource="https://kagura2718.github.io/Gitwee/timeline/2026/12/04#wH5tYKcgxA"/>
         </rdf:Seq>
     </items>
   </channel>
-  <item rdf:about="https://kagura2718.github.io/Gitwee/timeline/2026/12/09#P129867ifF">
+  <item rdf:about="https://kagura2718.github.io/Gitwee/timeline/2026/12/09#pE7KMsKL7K">
+      <title>[モンハンNow] 2026-12-09 これは楽勝 </title>
+      <link>https://kagura2718.github.io/Gitwee/timeline/2026/12/09#pE7KMsKL7K</link>
+      <description>
+        <![CDATA[日記,つぶやき,雑記帳,モンハンNow,モンハンNow]]></description>
+      <dc:creator>e神楽 &lt;kagura2718@gmail.com&gt;</dc:creator>
+      <dc:date>2026-12-09T13:11:28.69Z</dc:date>
+    </item>
+    <item rdf:about="https://kagura2718.github.io/Gitwee/timeline/2026/12/09#P129867ifF">
       <title>[アニメ] [鬼滅の刃] 2026-12-09 録画が捕獲されていた。このシリーズ、まだアニメで観たことないかな？この頃には既に知ってたはず ...</title>
       <link>https://kagura2718.github.io/Gitwee/timeline/2026/12/09#P129867ifF</link>
       <description>
         <![CDATA[日記,つぶやき,雑記帳,アニメ,鬼滅の刃,アニメ,鬼滅の刃]]></description>
       <dc:creator>e神楽 &lt;kagura2718@gmail.com&gt;</dc:creator>
-      <dc:date>2026-12-09T08:08:26.37Z</dc:date>
+      <dc:date>2026-12-09T09:25:40.00Z</dc:date>
+    </item>
+    <item rdf:about="https://kagura2718.github.io/Gitwee/timeline/2026/12/09#pYtwptPh7t">
+      <title>[モンハンNow] 2026-12-09 武器強化の儀 ミクニ亜種     ボックスが溢れてきたので、適当に。</title>
+      <link>https://kagura2718.github.io/Gitwee/timeline/2026/12/09#pYtwptPh7t</link>
+      <description>
+        <![CDATA[日記,つぶやき,雑記帳,モンハンNow,モンハンNow]]></description>
+      <dc:creator>e神楽 &lt;kagura2718@gmail.com&gt;</dc:creator>
+      <dc:date>2026-12-09T06:51:08.00Z</dc:date>
     </item>
     <item rdf:about="https://kagura2718.github.io/Gitwee/timeline/2026/12/09#JgCfyyvb0n">
       <title>[登山] [Web] [炎上] 2026-12-09 やっぱりきたね。ここも見ているだけでも古いインターフェースだから、内部も推して知るべし。とい ...</title>
@@ -174,21 +190,5 @@
         <![CDATA[日記,つぶやき,雑記帳,モンハンNow,モンハンNow]]></description>
       <dc:creator>e神楽 &lt;kagura2718@gmail.com&gt;</dc:creator>
       <dc:date>2026-12-04T23:33:40.00Z</dc:date>
-    </item>
-    <item rdf:about="https://kagura2718.github.io/Gitwee/timeline/2026/12/04#--ij_CEdEz">
-      <title>[登山] [Web] 2026-12-04 ヤマケイが新しいコンテンツを産み出したのか。基本的に百名山とか気にしないようにしてるけど、こ ...</title>
-      <link>https://kagura2718.github.io/Gitwee/timeline/2026/12/04#--ij_CEdEz</link>
-      <description>
-        <![CDATA[日記,つぶやき,雑記帳,登山,Web,登山,Web]]></description>
-      <dc:creator>e神楽 &lt;kagura2718@gmail.com&gt;</dc:creator>
-      <dc:date>2026-12-04T22:26:36.00Z</dc:date>
-    </item>
-    <item rdf:about="https://kagura2718.github.io/Gitwee/timeline/2026/12/04#wH5tYKcgxA">
-      <title>[ポケモンgo] 2026-12-04 来週末がまとめのコミュニティデイ。 【ポケモンGO】12月のコミュニティデイ(2026) 一 ...</title>
-      <link>https://kagura2718.github.io/Gitwee/timeline/2026/12/04#wH5tYKcgxA</link>
-      <description>
-        <![CDATA[日記,つぶやき,雑記帳,ポケモンgo,ポケモンgo]]></description>
-      <dc:creator>e神楽 &lt;kagura2718@gmail.com&gt;</dc:creator>
-      <dc:date>2026-12-04T21:04:18.00Z</dc:date>
     </item>
   </rdf:RDF>
