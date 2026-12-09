@@ -4,11 +4,12 @@
     <title>山旅と AR と一人旅と</title>
     <link>https://kagura2718.github.io/</link>
     <description>登山,生活,PokémonGo,Ingress,時事,日常,スポーツ,ランニング,自転車,ゲーム,位置ゲーム,ネットwatch,炎上,北陸,雪国</description>
-    <dc:date>2026-12-09T03:51:24.99Z</dc:date>
+    <dc:date>2026-12-09T08:08:26.36Z</dc:date>
     <dc:language>ja</dc:language>
     <items>
       <rdf:Seq>
-        <rdf:li rdf:resource="https://kagura2718.github.io/Gitwee/timeline/2026/12/09#JgCfyyvb0n"/>
+        <rdf:li rdf:resource="https://kagura2718.github.io/Gitwee/timeline/2026/12/09#P129867ifF"/>
+          <rdf:li rdf:resource="https://kagura2718.github.io/Gitwee/timeline/2026/12/09#JgCfyyvb0n"/>
           <rdf:li rdf:resource="https://kagura2718.github.io/Gitwee/timeline/2026/12/09#3WaqCKprrO"/>
           <rdf:li rdf:resource="https://kagura2718.github.io/Gitwee/timeline/2026/12/08#I1LFjGnEx7"/>
           <rdf:li rdf:resource="https://kagura2718.github.io/Gitwee/timeline/2026/12/08#KOTH45VPtC"/>
@@ -27,17 +28,24 @@
           <rdf:li rdf:resource="https://kagura2718.github.io/Gitwee/timeline/2026/12/05#Cw5LoWt5Iw"/>
           <rdf:li rdf:resource="https://kagura2718.github.io/Gitwee/timeline/2026/12/04#--ij_CEdEz"/>
           <rdf:li rdf:resource="https://kagura2718.github.io/Gitwee/timeline/2026/12/04#wH5tYKcgxA"/>
-          <rdf:li rdf:resource="https://kagura2718.github.io/Gitwee/timeline/2026/12/04#wszfdy1se7"/>
         </rdf:Seq>
     </items>
   </channel>
-  <item rdf:about="https://kagura2718.github.io/Gitwee/timeline/2026/12/09#JgCfyyvb0n">
+  <item rdf:about="https://kagura2718.github.io/Gitwee/timeline/2026/12/09#P129867ifF">
+      <title>[アニメ] [鬼滅の刃] 2026-12-09 録画が捕獲されていた。このシリーズ、まだアニメで観たことないかな？この頃には既に知ってたはず ...</title>
+      <link>https://kagura2718.github.io/Gitwee/timeline/2026/12/09#P129867ifF</link>
+      <description>
+        <![CDATA[日記,つぶやき,雑記帳,アニメ,鬼滅の刃,アニメ,鬼滅の刃]]></description>
+      <dc:creator>e神楽 &lt;kagura2718@gmail.com&gt;</dc:creator>
+      <dc:date>2026-12-09T08:08:26.37Z</dc:date>
+    </item>
+    <item rdf:about="https://kagura2718.github.io/Gitwee/timeline/2026/12/09#JgCfyyvb0n">
       <title>[登山] [Web] [炎上] 2026-12-09 やっぱりきたね。ここも見ているだけでも古いインターフェースだから、内部も推して知るべし。とい ...</title>
       <link>https://kagura2718.github.io/Gitwee/timeline/2026/12/09#JgCfyyvb0n</link>
       <description>
         <![CDATA[日記,つぶやき,雑記帳,登山,Web,炎上,登山,Web,炎上]]></description>
       <dc:creator>e神楽 &lt;kagura2718@gmail.com&gt;</dc:creator>
-      <dc:date>2026-12-09T03:51:24.99Z</dc:date>
+      <dc:date>2026-12-09T06:21:06.00Z</dc:date>
     </item>
     <item rdf:about="https://kagura2718.github.io/Gitwee/timeline/2026/12/09#3WaqCKprrO">
       <title>[モンハンNow] 2026-12-09 昨日の時点。あとは微増できるかどうかだ。 </title>
@@ -45,7 +53,7 @@
       <description>
         <![CDATA[日記,つぶやき,雑記帳,モンハンNow,モンハンNow]]></description>
       <dc:creator>e神楽 &lt;kagura2718@gmail.com&gt;</dc:creator>
-      <dc:date>2026-12-09T03:51:24.99Z</dc:date>
+      <dc:date>2026-12-09T04:21:53.00Z</dc:date>
     </item>
     <item rdf:about="https://kagura2718.github.io/Gitwee/timeline/2026/12/08#I1LFjGnEx7">
       <title>[モンハンNow] 2026-12-08 防具最大強化の儀 マガイマガド鎧  </title>
@@ -182,13 +190,5 @@
         <![CDATA[日記,つぶやき,雑記帳,ポケモンgo,ポケモンgo]]></description>
       <dc:creator>e神楽 &lt;kagura2718@gmail.com&gt;</dc:creator>
       <dc:date>2026-12-04T21:04:18.00Z</dc:date>
-    </item>
-    <item rdf:about="https://kagura2718.github.io/Gitwee/timeline/2026/12/04#wszfdy1se7">
-      <title>[Web] [地理] [長野] 2026-12-04 松本市って… 変わった形してるんだね… 市町村合併が発生するとしたら、塩尻と山形村、朝日村。 ...</title>
-      <link>https://kagura2718.github.io/Gitwee/timeline/2026/12/04#wszfdy1se7</link>
-      <description>
-        <![CDATA[日記,つぶやき,雑記帳,Web,地理,長野,Web,地理,長野]]></description>
-      <dc:creator>e神楽 &lt;kagura2718@gmail.com&gt;</dc:creator>
-      <dc:date>2026-12-04T18:59:40.00Z</dc:date>
     </item>
   </rdf:RDF>
