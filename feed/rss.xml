@@ -4,11 +4,16 @@
     <title>山旅と AR と一人旅と</title>
     <link>https://kagura2718.github.io/</link>
     <description>登山,生活,PokémonGo,Ingress,時事,日常,スポーツ,ランニング,自転車,ゲーム,位置ゲーム,ネットwatch,炎上,北陸,雪国</description>
-    <dc:date>2026-12-10T03:30:54.49Z</dc:date>
+    <dc:date>2026-12-11T10:16:04.09Z</dc:date>
     <dc:language>ja</dc:language>
     <items>
       <rdf:Seq>
-        <rdf:li rdf:resource="https://kagura2718.github.io/Gitwee/timeline/2026/12/10#1DlPGRIKdr"/>
+        <rdf:li rdf:resource="https://kagura2718.github.io/Gitwee/timeline/2026/12/11#0jvcTq1E1G"/>
+          <rdf:li rdf:resource="https://kagura2718.github.io/Gitwee/timeline/2026/12/11#QpHDqsAeKh"/>
+          <rdf:li rdf:resource="https://kagura2718.github.io/Gitwee/timeline/2026/12/11#_ISVaMwIfi"/>
+          <rdf:li rdf:resource="https://kagura2718.github.io/Gitwee/timeline/2026/12/10#lNjIuPor0R"/>
+          <rdf:li rdf:resource="https://kagura2718.github.io/Gitwee/timeline/2026/12/11#FH2785JTUi"/>
+          <rdf:li rdf:resource="https://kagura2718.github.io/Gitwee/timeline/2026/12/10#1DlPGRIKdr"/>
           <rdf:li rdf:resource="https://kagura2718.github.io/Gitwee/timeline/2026/12/10#d0z0OXZqvR"/>
           <rdf:li rdf:resource="https://kagura2718.github.io/Gitwee/timeline/2026/12/09#wBazi40kUJ"/>
           <rdf:li rdf:resource="https://kagura2718.github.io/Gitwee/timeline/2026/12/10#rrhqLeOj7n"/>
@@ -23,21 +28,56 @@
           <rdf:li rdf:resource="https://kagura2718.github.io/Gitwee/timeline/2026/12/08#NnleS5iQTy"/>
           <rdf:li rdf:resource="https://kagura2718.github.io/Gitwee/timeline/2026/12/07#vaV-qvy_bW"/>
           <rdf:li rdf:resource="https://kagura2718.github.io/Gitwee/timeline/2026/12/07#LprCB7nbtt"/>
-          <rdf:li rdf:resource="https://kagura2718.github.io/Gitwee/timeline/2026/12/07#uIMTK00rh5"/>
-          <rdf:li rdf:resource="https://kagura2718.github.io/Gitwee/timeline/2026/12/07#bP-7eG9cLY"/>
-          <rdf:li rdf:resource="https://kagura2718.github.io/Diary/essay/2026/2026-12-05.htm"/>
-          <rdf:li rdf:resource="https://kagura2718.github.io/Gitwee/timeline/2026/12/06#mlNEDLyVBc"/>
-          <rdf:li rdf:resource="https://kagura2718.github.io/Gitwee/timeline/2026/12/06#EIwnWVQDz7"/>
         </rdf:Seq>
     </items>
   </channel>
-  <item rdf:about="https://kagura2718.github.io/Gitwee/timeline/2026/12/10#1DlPGRIKdr">
+  <item rdf:about="https://kagura2718.github.io/Gitwee/timeline/2026/12/11#0jvcTq1E1G">
+      <title>[ポケモンgo] 2026-12-11 自転車に乗りながら回してるとすぐに失くなるのだけど、しばらくの荒天続き、あっという間に、赤玉 ...</title>
+      <link>https://kagura2718.github.io/Gitwee/timeline/2026/12/11#0jvcTq1E1G</link>
+      <description>
+        <![CDATA[日記,つぶやき,雑記帳,ポケモンgo,ポケモンgo]]></description>
+      <dc:creator>e神楽 &lt;kagura2718@gmail.com&gt;</dc:creator>
+      <dc:date>2026-12-11T10:16:04.09Z</dc:date>
+    </item>
+    <item rdf:about="https://kagura2718.github.io/Gitwee/timeline/2026/12/11#QpHDqsAeKh">
+      <title>[Web] [長野] 2026-12-11 下諏訪で新規の道の駅か。 下諏訪町、道の駅の新設検討へ　移住促進などの施設「ホシスメバ」を活 ...</title>
+      <link>https://kagura2718.github.io/Gitwee/timeline/2026/12/11#QpHDqsAeKh</link>
+      <description>
+        <![CDATA[日記,つぶやき,雑記帳,Web,長野,Web,長野]]></description>
+      <dc:creator>e神楽 &lt;kagura2718@gmail.com&gt;</dc:creator>
+      <dc:date>2026-12-11T10:16:04.09Z</dc:date>
+    </item>
+    <item rdf:about="https://kagura2718.github.io/Gitwee/timeline/2026/12/11#_ISVaMwIfi">
+      <title>[料理] 2026-12-11 麻婆豆腐を錬成 </title>
+      <link>https://kagura2718.github.io/Gitwee/timeline/2026/12/11#_ISVaMwIfi</link>
+      <description>
+        <![CDATA[日記,つぶやき,雑記帳,料理,料理]]></description>
+      <dc:creator>e神楽 &lt;kagura2718@gmail.com&gt;</dc:creator>
+      <dc:date>2026-12-11T03:17:57.00Z</dc:date>
+    </item>
+    <item rdf:about="https://kagura2718.github.io/Gitwee/timeline/2026/12/10#lNjIuPor0R">
+      <title>[ポケモンgo] [Wayfarer] [Ingress] [モンハンNow] 2026-12-10 今は Wayfarer っていうのかな。違うような気がするけど、未だ、ときどき山の方や奥能登 ...</title>
+      <link>https://kagura2718.github.io/Gitwee/timeline/2026/12/10#lNjIuPor0R</link>
+      <description>
+        <![CDATA[日記,つぶやき,雑記帳,ポケモンgo,Wayfarer,Ingress,モンハンNow,ポケモンgo,Wayfarer,Ingress,モンハンNow]]></description>
+      <dc:creator>e神楽 &lt;kagura2718@gmail.com&gt;</dc:creator>
+      <dc:date>2026-12-10T21:46:05.00Z</dc:date>
+    </item>
+    <item rdf:about="https://kagura2718.github.io/Gitwee/timeline/2026/12/11#FH2785JTUi">
+      <title>[Web] [国際] [AI] 2026-12-11 OMG これはやべぇ 😲   たぶん、中国企業の、だよなぁ。</title>
+      <link>https://kagura2718.github.io/Gitwee/timeline/2026/12/11#FH2785JTUi</link>
+      <description>
+        <![CDATA[日記,つぶやき,雑記帳,Web,国際,AI,Web,国際,AI]]></description>
+      <dc:creator>e神楽 &lt;kagura2718@gmail.com&gt;</dc:creator>
+      <dc:date>2026-12-10T18:22:37.00Z</dc:date>
+    </item>
+    <item rdf:about="https://kagura2718.github.io/Gitwee/timeline/2026/12/10#1DlPGRIKdr">
       <title>[モンハンNow] 2026-12-10 昨日の戦績 </title>
       <link>https://kagura2718.github.io/Gitwee/timeline/2026/12/10#1DlPGRIKdr</link>
       <description>
         <![CDATA[日記,つぶやき,雑記帳,モンハンNow,モンハンNow]]></description>
       <dc:creator>e神楽 &lt;kagura2718@gmail.com&gt;</dc:creator>
-      <dc:date>2026-12-10T03:30:54.49Z</dc:date>
+      <dc:date>2026-12-10T17:18:33.00Z</dc:date>
     </item>
     <item rdf:about="https://kagura2718.github.io/Gitwee/timeline/2026/12/10#d0z0OXZqvR">
       <title>[ポケモンgo] 2026-12-10 ソロでいけましたね ✌️ </title>
@@ -45,7 +85,7 @@
       <description>
         <![CDATA[日記,つぶやき,雑記帳,ポケモンgo,ポケモンgo]]></description>
       <dc:creator>e神楽 &lt;kagura2718@gmail.com&gt;</dc:creator>
-      <dc:date>2026-12-10T03:30:54.49Z</dc:date>
+      <dc:date>2026-12-10T10:11:50.00Z</dc:date>
     </item>
     <item rdf:about="https://kagura2718.github.io/Gitwee/timeline/2026/12/09#wBazi40kUJ">
       <title>[Web] [時事] [炎上] [文化] 2026-12-09 かなりの部分でその通りだと思うのだけど、長すぎて届いて欲しい人にほど、届かない。辛いところだ ...</title>
@@ -53,7 +93,7 @@
       <description>
         <![CDATA[日記,つぶやき,雑記帳,Web,時事,炎上,文化,Web,時事,炎上,文化]]></description>
       <dc:creator>e神楽 &lt;kagura2718@gmail.com&gt;</dc:creator>
-      <dc:date>2026-12-10T03:30:54.49Z</dc:date>
+      <dc:date>2026-12-10T07:42:40.00Z</dc:date>
     </item>
     <item rdf:about="https://kagura2718.github.io/Gitwee/timeline/2026/12/10#rrhqLeOj7n">
       <title>[モンハンNow] 2026-12-10 まじかよ… 今までの努力はどこに… 😭 </title>
@@ -61,7 +101,7 @@
       <description>
         <![CDATA[日記,つぶやき,雑記帳,モンハンNow,モンハンNow]]></description>
       <dc:creator>e神楽 &lt;kagura2718@gmail.com&gt;</dc:creator>
-      <dc:date>2026-12-10T03:30:54.49Z</dc:date>
+      <dc:date>2026-12-10T06:13:12.00Z</dc:date>
     </item>
     <item rdf:about="https://kagura2718.github.io/Gitwee/timeline/2026/12/09#3WaqCKprrO">
       <title>[モンハンNow] 2026-12-09 昨日の時点。あとは微増できるかどうかだ。  ライボ、success できる気すらしない 😅  ...</title>
@@ -150,45 +190,5 @@
         <![CDATA[日記,つぶやき,雑記帳,モンハンNow,モンハンNow]]></description>
       <dc:creator>e神楽 &lt;kagura2718@gmail.com&gt;</dc:creator>
       <dc:date>2026-12-07T10:54:59.00Z</dc:date>
-    </item>
-    <item rdf:about="https://kagura2718.github.io/Gitwee/timeline/2026/12/07#uIMTK00rh5">
-      <title>[Web] [富来] 2026-12-07 おっと、誤解していた。てらおか風舎の金沢店というのは有松方面にあったのか。駅前通りの店のこと ...</title>
-      <link>https://kagura2718.github.io/Gitwee/timeline/2026/12/07#uIMTK00rh5</link>
-      <description>
-        <![CDATA[日記,つぶやき,雑記帳,Web,富来,Web,富来]]></description>
-      <dc:creator>e神楽 &lt;kagura2718@gmail.com&gt;</dc:creator>
-      <dc:date>2026-12-07T10:16:21.00Z</dc:date>
-    </item>
-    <item rdf:about="https://kagura2718.github.io/Gitwee/timeline/2026/12/07#bP-7eG9cLY">
-      <title>[Web] [炎上] [文化] 2026-12-07 昨日ぐらいからかおなしスキーの動画は流れてたんだけど、 55 歳だったのか。すげぇな 😂 </title>
-      <link>https://kagura2718.github.io/Gitwee/timeline/2026/12/07#bP-7eG9cLY</link>
-      <description>
-        <![CDATA[日記,つぶやき,雑記帳,Web,炎上,文化,Web,炎上,文化]]></description>
-      <dc:creator>e神楽 &lt;kagura2718@gmail.com&gt;</dc:creator>
-      <dc:date>2026-12-06T21:46:55.00Z</dc:date>
-    </item>
-    <item rdf:about="https://kagura2718.github.io/Diary/essay/2026/2026-12-05.htm">
-      <title>[ポケモンgo] [生活] [金沢] 2026-12-05 お散歩金沢</title>
-      <link>https://kagura2718.github.io/Diary/essay/2026/2026-12-05.htm</link>
-      <description>
-        <![CDATA[日記,随筆,簡約版,ポケモンgo,生活,金沢,ポケモンgo,生活,金沢]]></description>
-      <dc:creator>e神楽 &lt;kagura2718@gmail.com&gt;</dc:creator>
-      <dc:date>2026-12-05T21:12:57.00Z</dc:date>
-    </item>
-    <item rdf:about="https://kagura2718.github.io/Gitwee/timeline/2026/12/06#mlNEDLyVBc">
-      <title>[Web] [音楽] 2026-12-06 ストレートパーマにした？そして、歌ってるのはよく見るけど、喋ってるの、あんまり見たことなかっ ...</title>
-      <link>https://kagura2718.github.io/Gitwee/timeline/2026/12/06#mlNEDLyVBc</link>
-      <description>
-        <![CDATA[日記,つぶやき,雑記帳,Web,音楽,Web,音楽]]></description>
-      <dc:creator>e神楽 &lt;kagura2718@gmail.com&gt;</dc:creator>
-      <dc:date>2026-12-06T18:10:53.00Z</dc:date>
-    </item>
-    <item rdf:about="https://kagura2718.github.io/Gitwee/timeline/2026/12/06#EIwnWVQDz7">
-      <title>[ポケモンgo] 2026-12-06 またバグってたらしい 😂 アホだ 😂 </title>
-      <link>https://kagura2718.github.io/Gitwee/timeline/2026/12/06#EIwnWVQDz7</link>
-      <description>
-        <![CDATA[日記,つぶやき,雑記帳,ポケモンgo,ポケモンgo]]></description>
-      <dc:creator>e神楽 &lt;kagura2718@gmail.com&gt;</dc:creator>
-      <dc:date>2026-12-06T07:08:15.00Z</dc:date>
     </item>
   </rdf:RDF>
