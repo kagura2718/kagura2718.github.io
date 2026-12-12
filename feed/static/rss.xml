@@ -4,11 +4,12 @@
     <title>山旅と AR と一人旅と</title>
     <link>https://kagura2718.github.io/</link>
     <description>登山,生活,PokémonGo,Ingress,時事,日常,スポーツ,ランニング,自転車,ゲーム,位置ゲーム,ネットwatch,炎上,北陸,雪国</description>
-    <dc:date>2026-12-12T12:39:24.73Z</dc:date>
+    <dc:date>2026-12-12T12:51:47.66Z</dc:date>
     <dc:language>ja</dc:language>
     <items>
       <rdf:Seq>
         <rdf:li rdf:resource="https://kagura2718.github.io/Gitwee/jump/N7/N7hNTkUz2I.htm"/>
+        <rdf:li rdf:resource="https://kagura2718.github.io/Gitwee/jump/IH/IH_3cN6Xe4.htm"/>
         <rdf:li rdf:resource="https://kagura2718.github.io/Gitwee/jump/Fu/FufgrY6h_i.htm"/>
         <rdf:li rdf:resource="https://kagura2718.github.io/Gitwee/jump/b0/b0D3TpH08P.htm"/>
         <rdf:li rdf:resource="https://kagura2718.github.io/Gitwee/jump/_m/_mRFh2vOCz.htm"/>
@@ -27,7 +28,6 @@
         <rdf:li rdf:resource="https://kagura2718.github.io/Gitwee/jump/Hg/Hg6mCrmCBA.htm"/>
         <rdf:li rdf:resource="https://kagura2718.github.io/Gitwee/jump/-3/-3Qv6cnRPW.htm"/>
         <rdf:li rdf:resource="https://kagura2718.github.io/Gitwee/jump/Jz/Jz3MROWo4Y.htm"/>
-        <rdf:li rdf:resource="https://kagura2718.github.io/Gitwee/jump/wp/wpICq_RRL-.htm"/>
       </rdf:Seq>
     </items>
   </channel>
@@ -37,7 +37,15 @@
     <description>
         日記,つぶやき,雑記帳,Web,時事,炎上,Web,時事,炎上</description>
     <dc:creator>e神楽 &lt;kagura2718@gmail.com&gt;</dc:creator>
-    <dc:date>2026-12-12T12:39:24.73Z</dc:date>
+    <dc:date>2026-12-12T12:51:47.66Z</dc:date>
+  </item>
+  <item rdf:about="https://kagura2718.github.io/Gitwee/jump/IH/IH_3cN6Xe4.htm">
+    <title>[Web] [炎上] [文化] 2026-12-12  もう、この段階でまったく受けつけない。 😅 俺はこういう感性を持っていないが、現代人の、お ...</title>
+    <link>https://kagura2718.github.io/Gitwee/jump/IH/IH_3cN6Xe4.htm</link>
+    <description>
+        日記,つぶやき,雑記帳,Web,炎上,文化,Web,炎上,文化</description>
+    <dc:creator>e神楽 &lt;kagura2718@gmail.com&gt;</dc:creator>
+    <dc:date>2026-12-12T12:51:47.66Z</dc:date>
   </item>
   <item rdf:about="https://kagura2718.github.io/Gitwee/jump/Fu/FufgrY6h_i.htm">
     <title>[Web] [長野] 2026-12-11 下諏訪で新規の道の駅か。 下諏訪町、道の駅の新設検討へ　移住促進などの施設「ホシスメバ」を活 ...</title>
@@ -182,13 +190,5 @@
         日記,つぶやき,雑記帳,登山,Web,炎上,登山,Web,炎上</description>
     <dc:creator>e神楽 &lt;kagura2718@gmail.com&gt;</dc:creator>
     <dc:date>2026-12-09T06:21:06.00Z</dc:date>
-  </item>
-  <item rdf:about="https://kagura2718.github.io/Gitwee/jump/wp/wpICq_RRL-.htm">
-    <title>[モンハンNow] 2026-12-08 防具最大強化の儀 マガイマガド鎧  </title>
-    <link>https://kagura2718.github.io/Gitwee/jump/wp/wpICq_RRL-.htm</link>
-    <description>
-        日記,つぶやき,雑記帳,モンハンNow,モンハンNow</description>
-    <dc:creator>e神楽 &lt;kagura2718@gmail.com&gt;</dc:creator>
-    <dc:date>2026-12-08T13:31:36.00Z</dc:date>
   </item>
 </rdf:RDF>
