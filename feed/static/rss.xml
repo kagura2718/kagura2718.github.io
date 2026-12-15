@@ -4,12 +4,12 @@
     <title>山旅と AR と一人旅と</title>
     <link>https://kagura2718.github.io/</link>
     <description>登山,生活,PokémonGo,Ingress,時事,日常,スポーツ,ランニング,自転車,ゲーム,位置ゲーム,ネットwatch,炎上,北陸,雪国</description>
-    <dc:date>2026-12-15T03:31:39.05Z</dc:date>
+    <dc:date>2026-12-15T11:58:56.11Z</dc:date>
     <dc:language>ja</dc:language>
     <items>
       <rdf:Seq>
-        <rdf:li rdf:resource="https://kagura2718.github.io/Gitwee/jump/Y0/Y0M31Jw86P.htm"/>
         <rdf:li rdf:resource="https://kagura2718.github.io/Gitwee/jump/vn/vnZ3KaHEUt.htm"/>
+        <rdf:li rdf:resource="https://kagura2718.github.io/Gitwee/jump/Y0/Y0M31Jw86P.htm"/>
         <rdf:li rdf:resource="https://kagura2718.github.io/Gitwee/jump/XX/XXZhsvAQXH.htm"/>
         <rdf:li rdf:resource="https://kagura2718.github.io/Gitwee/jump/GY/GYXq3izHT7.htm"/>
         <rdf:li rdf:resource="https://kagura2718.github.io/Gitwee/jump/Ww/WwOCeHDcqD.htm"/>
@@ -31,21 +31,21 @@
       </rdf:Seq>
     </items>
   </channel>
-  <item rdf:about="https://kagura2718.github.io/Gitwee/jump/Y0/Y0M31Jw86P.htm">
-    <title>[アニメ] [薬屋のひとりごと] 2026-12-15 迫力のなさ、生命危機への切迫感のなさはいかんともし難い 😂   この後は…  予想してた。今 ...</title>
-    <link>https://kagura2718.github.io/Gitwee/jump/Y0/Y0M31Jw86P.htm</link>
-    <description>
-        日記,つぶやき,雑記帳,アニメ,薬屋のひとりごと,アニメ,薬屋のひとりごと</description>
-    <dc:creator>e神楽 &lt;kagura2718@gmail.com&gt;</dc:creator>
-    <dc:date>2026-12-15T03:31:39.05Z</dc:date>
-  </item>
   <item rdf:about="https://kagura2718.github.io/Gitwee/jump/vn/vnZ3KaHEUt.htm">
     <title>[登山] [Web] 2026-12-14 発売日ってことだからか、500 が公開されていた。鞍掛山が入ってるのかよ… これは意外、とい ...</title>
     <link>https://kagura2718.github.io/Gitwee/jump/vn/vnZ3KaHEUt.htm</link>
     <description>
         日記,つぶやき,雑記帳,登山,Web,登山,Web</description>
     <dc:creator>e神楽 &lt;kagura2718@gmail.com&gt;</dc:creator>
-    <dc:date>2026-12-15T03:31:39.05Z</dc:date>
+    <dc:date>2026-12-15T11:58:56.11Z</dc:date>
+  </item>
+  <item rdf:about="https://kagura2718.github.io/Gitwee/jump/Y0/Y0M31Jw86P.htm">
+    <title>[アニメ] [薬屋のひとりごと] 2026-12-15 迫力のなさ、生命危機への切迫感のなさはいかんともし難い 😂   この後は…  予想してた。今 ...</title>
+    <link>https://kagura2718.github.io/Gitwee/jump/Y0/Y0M31Jw86P.htm</link>
+    <description>
+        日記,つぶやき,雑記帳,アニメ,薬屋のひとりごと,アニメ,薬屋のひとりごと</description>
+    <dc:creator>e神楽 &lt;kagura2718@gmail.com&gt;</dc:creator>
+    <dc:date>2026-12-15T09:56:42.00Z</dc:date>
   </item>
   <item rdf:about="https://kagura2718.github.io/Gitwee/jump/XX/XXZhsvAQXH.htm">
     <title>[ポケモンgo] 2026-12-15 ソロでも楽だね。  おや。まずまず </title>
@@ -53,7 +53,7 @@
     <description>
         日記,つぶやき,雑記帳,ポケモンgo,ポケモンgo</description>
     <dc:creator>e神楽 &lt;kagura2718@gmail.com&gt;</dc:creator>
-    <dc:date>2026-12-15T03:31:39.05Z</dc:date>
+    <dc:date>2026-12-15T09:24:48.00Z</dc:date>
   </item>
   <item rdf:about="https://kagura2718.github.io/Gitwee/jump/GY/GYXq3izHT7.htm">
     <title>[Web] [薬屋のひとりごと] [音楽] 2026-12-15 『春が灯り』 米津だな、と思う曲だけど、 IRIS OUT ほど魂に響かないな。映画の方は人 ...</title>
