@@ -4,16 +4,18 @@
     <title>山旅と AR と一人旅と</title>
     <link>https://kagura2718.github.io/</link>
     <description>登山,生活,PokémonGo,Ingress,時事,日常,スポーツ,ランニング,自転車,ゲーム,位置ゲーム,ネットwatch,炎上,北陸,雪国</description>
-    <dc:date>2026-12-16T03:47:34.90Z</dc:date>
+    <dc:date>2026-12-16T09:13:22.71Z</dc:date>
     <dc:language>ja</dc:language>
     <items>
       <rdf:Seq>
-        <rdf:li rdf:resource="https://kagura2718.github.io/Gitwee/timeline/2026/12/16#NgQAB3-9da"/>
+        <rdf:li rdf:resource="https://kagura2718.github.io/Gitwee/timeline/2026/12/16#xjxtPmmXL1"/>
+          <rdf:li rdf:resource="https://kagura2718.github.io/Gitwee/timeline/2026/12/16#NgQAB3-9da"/>
           <rdf:li rdf:resource="https://kagura2718.github.io/Gitwee/timeline/2026/12/16#gs4p8rj0Uy"/>
+          <rdf:li rdf:resource="https://kagura2718.github.io/Gitwee/timeline/2026/12/16#Zi3-JpSzxD"/>
           <rdf:li rdf:resource="https://kagura2718.github.io/Gitwee/timeline/2026/12/14#oPlMGXq6wp"/>
           <rdf:li rdf:resource="https://kagura2718.github.io/Gitwee/timeline/2026/12/15#cH0KfvbrWn"/>
-          <rdf:li rdf:resource="https://kagura2718.github.io/Gitwee/timeline/2026/12/12#Ab-wxqqeKb"/>
           <rdf:li rdf:resource="https://kagura2718.github.io/Gitwee/timeline/2026/12/16#8GwnXzg2g_"/>
+          <rdf:li rdf:resource="https://kagura2718.github.io/Gitwee/timeline/2026/12/12#Ab-wxqqeKb"/>
           <rdf:li rdf:resource="https://kagura2718.github.io/Gitwee/timeline/2026/12/15#p7oKrNTUQQ"/>
           <rdf:li rdf:resource="https://kagura2718.github.io/Gitwee/timeline/2026/12/15#u7Xl20G2zi"/>
           <rdf:li rdf:resource="https://kagura2718.github.io/Gitwee/timeline/2026/12/15#9VGQ2UzPJ1"/>
@@ -26,18 +28,24 @@
           <rdf:li rdf:resource="https://kagura2718.github.io/Gitwee/timeline/2026/12/13#GeREVuLfNS"/>
           <rdf:li rdf:resource="https://kagura2718.github.io/Gitwee/timeline/2026/12/14#D1m4OboqBF"/>
           <rdf:li rdf:resource="https://kagura2718.github.io/Gitwee/timeline/2026/12/13#Y14DlpSeHi"/>
-          <rdf:li rdf:resource="https://kagura2718.github.io/Gitwee/timeline/2026/12/12#MM-jzyM_Uw"/>
-          <rdf:li rdf:resource="https://kagura2718.github.io/Gitwee/timeline/2026/12/11#QpHDqsAeKh"/>
         </rdf:Seq>
     </items>
   </channel>
-  <item rdf:about="https://kagura2718.github.io/Gitwee/timeline/2026/12/16#NgQAB3-9da">
+  <item rdf:about="https://kagura2718.github.io/Gitwee/timeline/2026/12/16#xjxtPmmXL1">
+      <title>[Web] [奥能登] 2026-12-16 ゾウゾウ鼻の難所は開通したようだ。山ごとごっそり削ったのだろう。はやく見に行きたい。 </title>
+      <link>https://kagura2718.github.io/Gitwee/timeline/2026/12/16#xjxtPmmXL1</link>
+      <description>
+        <![CDATA[日記,つぶやき,雑記帳,Web,奥能登,Web,奥能登]]></description>
+      <dc:creator>e神楽 &lt;kagura2718@gmail.com&gt;</dc:creator>
+      <dc:date>2026-12-16T09:13:22.71Z</dc:date>
+    </item>
+    <item rdf:about="https://kagura2718.github.io/Gitwee/timeline/2026/12/16#NgQAB3-9da">
       <title>[Web] [時事] [炎上] 2026-12-16 へー。 10 年近く前か。今までまったく見かけなかったネタだ。 </title>
       <link>https://kagura2718.github.io/Gitwee/timeline/2026/12/16#NgQAB3-9da</link>
       <description>
         <![CDATA[日記,つぶやき,雑記帳,Web,時事,炎上,Web,時事,炎上]]></description>
       <dc:creator>e神楽 &lt;kagura2718@gmail.com&gt;</dc:creator>
-      <dc:date>2026-12-16T03:47:34.90Z</dc:date>
+      <dc:date>2026-12-16T07:11:46.00Z</dc:date>
     </item>
     <item rdf:about="https://kagura2718.github.io/Gitwee/timeline/2026/12/16#gs4p8rj0Uy">
       <title>[Web] [炎上] 2026-12-16 この運転事故動画もまぁまぁ流れてくる。これは  撮影側に非がない  ということを言明した上で ...</title>
@@ -45,7 +53,15 @@
       <description>
         <![CDATA[日記,つぶやき,雑記帳,Web,炎上,Web,炎上]]></description>
       <dc:creator>e神楽 &lt;kagura2718@gmail.com&gt;</dc:creator>
-      <dc:date>2026-12-16T03:47:34.90Z</dc:date>
+      <dc:date>2026-12-16T05:22:12.00Z</dc:date>
+    </item>
+    <item rdf:about="https://kagura2718.github.io/Gitwee/timeline/2026/12/16#Zi3-JpSzxD">
+      <title>[生活] [Web] [炎上] [AI] 2026-12-16 これも話題になってる。シュレッダーで裁断した紙の情報を AI を使って復元する。粉々の紙を拡 ...</title>
+      <link>https://kagura2718.github.io/Gitwee/timeline/2026/12/16#Zi3-JpSzxD</link>
+      <description>
+        <![CDATA[日記,つぶやき,雑記帳,生活,Web,炎上,AI,生活,Web,炎上,AI]]></description>
+      <dc:creator>e神楽 &lt;kagura2718@gmail.com&gt;</dc:creator>
+      <dc:date>2026-12-16T03:40:42.00Z</dc:date>
     </item>
     <item rdf:about="https://kagura2718.github.io/Gitwee/timeline/2026/12/14#oPlMGXq6wp">
       <title>[登山] [Web] 2026-12-14 発売日ってことだからか、500 が公開されていた。鞍掛山が入ってるのかよ… これは意外、とい ...</title>
@@ -63,6 +79,14 @@
       <dc:creator>e神楽 &lt;kagura2718@gmail.com&gt;</dc:creator>
       <dc:date>2026-12-15T14:52:02.00Z</dc:date>
     </item>
+    <item rdf:about="https://kagura2718.github.io/Gitwee/timeline/2026/12/16#8GwnXzg2g_">
+      <title>[登山] [生活] [宝達山] 2026-12-16 本日の登頂  晴れてて光が当たると槍も識別できる。でも写真じゃ分からないな…  一応、冬だけ ...</title>
+      <link>https://kagura2718.github.io/Gitwee/timeline/2026/12/16#8GwnXzg2g_</link>
+      <description>
+        <![CDATA[日記,つぶやき,雑記帳,登山,生活,宝達山,登山,生活,宝達山]]></description>
+      <dc:creator>e神楽 &lt;kagura2718@gmail.com&gt;</dc:creator>
+      <dc:date>2026-12-15T14:18:58.00Z</dc:date>
+    </item>
     <item rdf:about="https://kagura2718.github.io/Gitwee/timeline/2026/12/12#Ab-wxqqeKb">
       <title>[石川] [加賀] 2026-12-12 へー、ここ、知らないね。   ここ、か… これは行ったことないだろうね。この尾根の反対側、加 ...</title>
       <link>https://kagura2718.github.io/Gitwee/timeline/2026/12/12#Ab-wxqqeKb</link>
@@ -70,14 +94,6 @@
         <![CDATA[日記,つぶやき,雑記帳,石川,加賀,石川,加賀]]></description>
       <dc:creator>e神楽 &lt;kagura2718@gmail.com&gt;</dc:creator>
       <dc:date>2026-12-15T04:13:08.00Z</dc:date>
-    </item>
-    <item rdf:about="https://kagura2718.github.io/Gitwee/timeline/2026/12/16#8GwnXzg2g_">
-      <title>[登山] [生活] [宝達山] 2026-12-16 本日の登頂  晴れてて光が当たると槍も識別できる。でも写真じゃ分からないな… </title>
-      <link>https://kagura2718.github.io/Gitwee/timeline/2026/12/16#8GwnXzg2g_</link>
-      <description>
-        <![CDATA[日記,つぶやき,雑記帳,登山,生活,宝達山,登山,生活,宝達山]]></description>
-      <dc:creator>e神楽 &lt;kagura2718@gmail.com&gt;</dc:creator>
-      <dc:date>2026-12-15T11:48:51.00Z</dc:date>
     </item>
     <item rdf:about="https://kagura2718.github.io/Gitwee/timeline/2026/12/15#p7oKrNTUQQ">
       <title>[アニメ] [薬屋のひとりごと] 2026-12-15 迫力のなさ、生命危機への切迫感のなさはいかんともし難い 😂   この後は…  予想してた。今 ...</title>
@@ -174,21 +190,5 @@
         <![CDATA[日記,つぶやき,雑記帳,登山,Web,グレートトラバース,登山,Web,グレートトラバース]]></description>
       <dc:creator>e神楽 &lt;kagura2718@gmail.com&gt;</dc:creator>
       <dc:date>2026-12-13T05:11:46.00Z</dc:date>
-    </item>
-    <item rdf:about="https://kagura2718.github.io/Gitwee/timeline/2026/12/12#MM-jzyM_Uw">
-      <title>[Web] [炎上] [文化] 2026-12-12  もう、この段階でまったく受けつけない。 😅 俺はこういう感性を持っていないが、現代人の、お ...</title>
-      <link>https://kagura2718.github.io/Gitwee/timeline/2026/12/12#MM-jzyM_Uw</link>
-      <description>
-        <![CDATA[日記,つぶやき,雑記帳,Web,炎上,文化,Web,炎上,文化]]></description>
-      <dc:creator>e神楽 &lt;kagura2718@gmail.com&gt;</dc:creator>
-      <dc:date>2026-12-12T14:46:36.00Z</dc:date>
-    </item>
-    <item rdf:about="https://kagura2718.github.io/Gitwee/timeline/2026/12/11#QpHDqsAeKh">
-      <title>[Web] [長野] 2026-12-11 下諏訪で新規の道の駅か。 下諏訪町、道の駅の新設検討へ　移住促進などの施設「ホシスメバ」を活 ...</title>
-      <link>https://kagura2718.github.io/Gitwee/timeline/2026/12/11#QpHDqsAeKh</link>
-      <description>
-        <![CDATA[日記,つぶやき,雑記帳,Web,長野,Web,長野]]></description>
-      <dc:creator>e神楽 &lt;kagura2718@gmail.com&gt;</dc:creator>
-      <dc:date>2026-12-12T05:44:40.00Z</dc:date>
     </item>
   </rdf:RDF>
