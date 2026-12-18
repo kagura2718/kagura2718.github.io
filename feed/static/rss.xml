@@ -4,11 +4,12 @@
     <title>山旅と AR と一人旅と</title>
     <link>https://kagura2718.github.io/</link>
     <description>登山,生活,PokémonGo,Ingress,時事,日常,スポーツ,ランニング,自転車,ゲーム,位置ゲーム,ネットwatch,炎上,北陸,雪国</description>
-    <dc:date>2026-12-18T03:13:42.63Z</dc:date>
+    <dc:date>2026-12-18T04:05:25.74Z</dc:date>
     <dc:language>ja</dc:language>
     <items>
       <rdf:Seq>
         <rdf:li rdf:resource="https://kagura2718.github.io/Gitwee/jump/WZ/WZKA7aYryH.htm"/>
+        <rdf:li rdf:resource="https://kagura2718.github.io/Gitwee/jump/Wr/WrSFSXqssm.htm"/>
         <rdf:li rdf:resource="https://kagura2718.github.io/Gitwee/jump/lT/lTJVW913Ug.htm"/>
         <rdf:li rdf:resource="https://kagura2718.github.io/Gitwee/jump/74/74mmHuIcQw.htm"/>
         <rdf:li rdf:resource="https://kagura2718.github.io/Gitwee/jump/eg/egwqOfyhsB.htm"/>
@@ -27,7 +28,6 @@
         <rdf:li rdf:resource="https://kagura2718.github.io/Gitwee/jump/GY/GYXq3izHT7.htm"/>
         <rdf:li rdf:resource="https://kagura2718.github.io/Gitwee/jump/Ww/WwOCeHDcqD.htm"/>
         <rdf:li rdf:resource="https://kagura2718.github.io/Gitwee/jump/b0/b0D3TpH08P.htm"/>
-        <rdf:li rdf:resource="https://kagura2718.github.io/Gitwee/jump/N7/N7hNTkUz2I.htm"/>
       </rdf:Seq>
     </items>
   </channel>
@@ -37,7 +37,15 @@
     <description>
         日記,つぶやき,雑記帳,Web,AI,Web,AI</description>
     <dc:creator>e神楽 &lt;kagura2718@gmail.com&gt;</dc:creator>
-    <dc:date>2026-12-18T03:13:42.63Z</dc:date>
+    <dc:date>2026-12-18T04:05:25.74Z</dc:date>
+  </item>
+  <item rdf:about="https://kagura2718.github.io/Gitwee/jump/Wr/WrSFSXqssm.htm">
+    <title>[Web] [国際] 2026-12-18 おもしれぇや。日本育ちの中国両親から産まれた女の子 (シベ族でいいのかな？) 日本語が上手な ...</title>
+    <link>https://kagura2718.github.io/Gitwee/jump/Wr/WrSFSXqssm.htm</link>
+    <description>
+        日記,つぶやき,雑記帳,Web,国際,Web,国際</description>
+    <dc:creator>e神楽 &lt;kagura2718@gmail.com&gt;</dc:creator>
+    <dc:date>2026-12-18T04:05:25.74Z</dc:date>
   </item>
   <item rdf:about="https://kagura2718.github.io/Gitwee/jump/lT/lTJVW913Ug.htm">
     <title>[Web] [奥能登] 2026-12-17 ほう、町野に… はっきり覚えてないけど、仮設の生コン施設がどこかにできるってニュースで読んだ ...</title>
@@ -182,13 +190,5 @@
         日記,随筆,簡約版,登山,生活,宝達山,登山,生活,宝達山</description>
     <dc:creator>e神楽 &lt;kagura2718@gmail.com&gt;</dc:creator>
     <dc:date>2026-12-12T03:57:39.00Z</dc:date>
-  </item>
-  <item rdf:about="https://kagura2718.github.io/Gitwee/jump/N7/N7hNTkUz2I.htm">
-    <title>[Web] [時事] [炎上] 2026-12-12 ここは当たってると思う。自衛隊の隊員が死ぬぐらいのこと、大したこととは思っていなさそう。   ...</title>
-    <link>https://kagura2718.github.io/Gitwee/jump/N7/N7hNTkUz2I.htm</link>
-    <description>
-        日記,つぶやき,雑記帳,Web,時事,炎上,Web,時事,炎上</description>
-    <dc:creator>e神楽 &lt;kagura2718@gmail.com&gt;</dc:creator>
-    <dc:date>2026-12-13T06:29:31.00Z</dc:date>
   </item>
 </rdf:RDF>
