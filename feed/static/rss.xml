@@ -4,12 +4,13 @@
     <title>山旅と AR と一人旅と</title>
     <link>https://kagura2718.github.io/</link>
     <description>登山,生活,PokémonGo,Ingress,時事,日常,スポーツ,ランニング,自転車,ゲーム,位置ゲーム,ネットwatch,炎上,北陸,雪国</description>
-    <dc:date>2026-12-22T03:06:26.54Z</dc:date>
+    <dc:date>2026-12-22T14:30:02.01Z</dc:date>
     <dc:language>ja</dc:language>
     <items>
       <rdf:Seq>
         <rdf:li rdf:resource="https://kagura2718.github.io/Gitwee/jump/ZK/ZKIGKtr9Um.htm"/>
         <rdf:li rdf:resource="https://kagura2718.github.io/Gitwee/jump/gD/gD7dfeu0gO.htm"/>
+        <rdf:li rdf:resource="https://kagura2718.github.io/Gitwee/jump/Dy/Dylvh05z8r.htm"/>
         <rdf:li rdf:resource="https://kagura2718.github.io/Gitwee/jump/sp/sp4XtVb8Q4.htm"/>
         <rdf:li rdf:resource="https://kagura2718.github.io/Gitwee/jump/wD/wD1n6d9qz_.htm"/>
         <rdf:li rdf:resource="https://kagura2718.github.io/Gitwee/jump/iJ/iJPBGUOgpX.htm"/>
@@ -27,17 +28,16 @@
         <rdf:li rdf:resource="https://kagura2718.github.io/Gitwee/jump/52/52vKnWDKv-.htm"/>
         <rdf:li rdf:resource="https://kagura2718.github.io/Gitwee/jump/Ot/OtJ0-tkJhr.htm"/>
         <rdf:li rdf:resource="https://kagura2718.github.io/Gitwee/jump/DG/DGYmc9IrVE.htm"/>
-        <rdf:li rdf:resource="https://kagura2718.github.io/Gitwee/jump/WZ/WZKA7aYryH.htm"/>
       </rdf:Seq>
     </items>
   </channel>
   <item rdf:about="https://kagura2718.github.io/Gitwee/jump/ZK/ZKIGKtr9Um.htm">
-    <title>[生活] 2026-12-21 寒いせいかな。お腹が痛くなり、予定のお散歩はできなかった。赤玉は 300 ほど廃棄。 画面も ...</title>
+    <title>[ポケモンgo] [生活] 2026-12-21 寒いせいかな。お腹が痛くなり、予定のお散歩はできなかった。赤玉は 300 ほど廃棄。 どのゲ ...</title>
     <link>https://kagura2718.github.io/Gitwee/jump/ZK/ZKIGKtr9Um.htm</link>
     <description>
-        日記,つぶやき,雑記帳,生活,生活</description>
+        日記,つぶやき,雑記帳,ポケモンgo,生活,ポケモンgo,生活</description>
     <dc:creator>e神楽 &lt;kagura2718@gmail.com&gt;</dc:creator>
-    <dc:date>2026-12-22T03:06:26.54Z</dc:date>
+    <dc:date>2026-12-22T14:30:02.01Z</dc:date>
   </item>
   <item rdf:about="https://kagura2718.github.io/Gitwee/jump/gD/gD7dfeu0gO.htm">
     <title>[料理] 2026-12-21 久々のだし巻き  なめこで簡易ラーメン </title>
@@ -46,6 +46,14 @@
         日記,つぶやき,雑記帳,料理,料理</description>
     <dc:creator>e神楽 &lt;kagura2718@gmail.com&gt;</dc:creator>
     <dc:date>2026-12-21T22:37:19.00Z</dc:date>
+  </item>
+  <item rdf:about="https://kagura2718.github.io/Gitwee/jump/Dy/Dylvh05z8r.htm">
+    <title>[登山] [生活] [宝達山] 2026-12-22 お散歩 宝達山</title>
+    <link>https://kagura2718.github.io/Gitwee/jump/Dy/Dylvh05z8r.htm</link>
+    <description>
+        日記,随筆,簡約版,登山,生活,宝達山,登山,生活,宝達山</description>
+    <dc:creator>e神楽 &lt;kagura2718@gmail.com&gt;</dc:creator>
+    <dc:date>2026-12-21T21:27:16.00Z</dc:date>
   </item>
   <item rdf:about="https://kagura2718.github.io/Gitwee/jump/sp/sp4XtVb8Q4.htm">
     <title>[Web] [AI] 2026-12-22 これはもう人間には勝てなさそう。バドミントンのコートは狭すぎるし、打ち返す対象物のスピードも ...</title>
@@ -182,13 +190,5 @@
         日記,つぶやき,雑記帳,モンハンNow,モンハンNow</description>
     <dc:creator>e神楽 &lt;kagura2718@gmail.com&gt;</dc:creator>
     <dc:date>2026-12-19T11:15:15.00Z</dc:date>
-  </item>
-  <item rdf:about="https://kagura2718.github.io/Gitwee/jump/WZ/WZKA7aYryH.htm">
-    <title>[Web] [AI] 2026-12-18 使用後のこの器具を洗うの大変そうだ。トヨタ製なのかな。これはフィジカル AI というにも、も ...</title>
-    <link>https://kagura2718.github.io/Gitwee/jump/WZ/WZKA7aYryH.htm</link>
-    <description>
-        日記,つぶやき,雑記帳,Web,AI,Web,AI</description>
-    <dc:creator>e神楽 &lt;kagura2718@gmail.com&gt;</dc:creator>
-    <dc:date>2026-12-18T14:11:17.00Z</dc:date>
   </item>
 </rdf:RDF>
