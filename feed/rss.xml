@@ -4,11 +4,12 @@
     <title>山旅と AR と一人旅と</title>
     <link>https://kagura2718.github.io/</link>
     <description>登山,生活,PokémonGo,Ingress,時事,日常,スポーツ,ランニング,自転車,ゲーム,位置ゲーム,ネットwatch,炎上,北陸,雪国</description>
-    <dc:date>2026-12-22T14:30:02.01Z</dc:date>
+    <dc:date>2026-12-23T02:59:34.93Z</dc:date>
     <dc:language>ja</dc:language>
     <items>
       <rdf:Seq>
-        <rdf:li rdf:resource="https://kagura2718.github.io/Gitwee/timeline/2026/12/21#6CAslFRTuq"/>
+        <rdf:li rdf:resource="https://kagura2718.github.io/Gitwee/timeline/2026/12/23#fsqraBIRd7"/>
+          <rdf:li rdf:resource="https://kagura2718.github.io/Gitwee/timeline/2026/12/21#6CAslFRTuq"/>
           <rdf:li rdf:resource="https://kagura2718.github.io/Gitwee/timeline/2026/12/21#_0lto1x4bK"/>
           <rdf:li rdf:resource="https://kagura2718.github.io/Diary/essay/2026/2026-12-22.htm"/>
           <rdf:li rdf:resource="https://kagura2718.github.io/Gitwee/timeline/2026/12/22#6sYUZpBTjl"/>
@@ -27,17 +28,24 @@
           <rdf:li rdf:resource="https://kagura2718.github.io/Gitwee/timeline/2026/12/20#KPtIOCNORH"/>
           <rdf:li rdf:resource="https://kagura2718.github.io/Gitwee/timeline/2026/12/19#Tjt20Z4WjC"/>
           <rdf:li rdf:resource="https://kagura2718.github.io/Gitwee/timeline/2026/12/20#7AetFKcsaY"/>
-          <rdf:li rdf:resource="https://kagura2718.github.io/Gitwee/timeline/2026/12/20#Mqtj-Ff4l2"/>
         </rdf:Seq>
     </items>
   </channel>
-  <item rdf:about="https://kagura2718.github.io/Gitwee/timeline/2026/12/21#6CAslFRTuq">
+  <item rdf:about="https://kagura2718.github.io/Gitwee/timeline/2026/12/23#fsqraBIRd7">
+      <title>[Web] [映画] [薬屋のひとりごと] [音楽] 2026-12-23 やっぱり、人気なのか… しかし、米津君のことに言及してない記事なのだな。 大作2作の陰で「薬 ...</title>
+      <link>https://kagura2718.github.io/Gitwee/timeline/2026/12/23#fsqraBIRd7</link>
+      <description>
+        <![CDATA[日記,つぶやき,雑記帳,Web,映画,薬屋のひとりごと,音楽,Web,映画,薬屋のひとりごと,音楽]]></description>
+      <dc:creator>e神楽 &lt;kagura2718@gmail.com&gt;</dc:creator>
+      <dc:date>2026-12-23T02:59:34.93Z</dc:date>
+    </item>
+    <item rdf:about="https://kagura2718.github.io/Gitwee/timeline/2026/12/21#6CAslFRTuq">
       <title>[ポケモンgo] [生活] 2026-12-21 寒いせいかな。お腹が痛くなり、予定のお散歩はできなかった。赤玉は 300 ほど廃棄。 どのゲ ...</title>
       <link>https://kagura2718.github.io/Gitwee/timeline/2026/12/21#6CAslFRTuq</link>
       <description>
         <![CDATA[日記,つぶやき,雑記帳,ポケモンgo,生活,ポケモンgo,生活]]></description>
       <dc:creator>e神楽 &lt;kagura2718@gmail.com&gt;</dc:creator>
-      <dc:date>2026-12-22T14:30:02.01Z</dc:date>
+      <dc:date>2026-12-22T16:00:26.00Z</dc:date>
     </item>
     <item rdf:about="https://kagura2718.github.io/Gitwee/timeline/2026/12/21#_0lto1x4bK">
       <title>[料理] 2026-12-21 久々のだし巻き  なめこで簡易ラーメン </title>
@@ -182,13 +190,5 @@
         <![CDATA[日記,つぶやき,雑記帳,ポケモンgo,ポケモンgo]]></description>
       <dc:creator>e神楽 &lt;kagura2718@gmail.com&gt;</dc:creator>
       <dc:date>2026-12-19T13:43:01.00Z</dc:date>
-    </item>
-    <item rdf:about="https://kagura2718.github.io/Gitwee/timeline/2026/12/20#Mqtj-Ff4l2">
-      <title>[モンハンNow] 2026-12-20 レアミツネ ⭐ 9  ソロでは勝率 5% ぐらい… だいぶコツは分かってきたので、これから上 ...</title>
-      <link>https://kagura2718.github.io/Gitwee/timeline/2026/12/20#Mqtj-Ff4l2</link>
-      <description>
-        <![CDATA[日記,つぶやき,雑記帳,モンハンNow,モンハンNow]]></description>
-      <dc:creator>e神楽 &lt;kagura2718@gmail.com&gt;</dc:creator>
-      <dc:date>2026-12-19T11:15:15.00Z</dc:date>
     </item>
   </rdf:RDF>
