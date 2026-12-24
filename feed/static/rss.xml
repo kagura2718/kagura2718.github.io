@@ -4,12 +4,13 @@
     <title>山旅と AR と一人旅と</title>
     <link>https://kagura2718.github.io/</link>
     <description>登山,生活,PokémonGo,Ingress,時事,日常,スポーツ,ランニング,自転車,ゲーム,位置ゲーム,ネットwatch,炎上,北陸,雪国</description>
-    <dc:date>2026-12-24T08:24:01.39Z</dc:date>
+    <dc:date>2026-12-24T13:48:42.10Z</dc:date>
     <dc:language>ja</dc:language>
     <items>
       <rdf:Seq>
         <rdf:li rdf:resource="https://kagura2718.github.io/Gitwee/jump/zD/zDMaaptBbC.htm"/>
         <rdf:li rdf:resource="https://kagura2718.github.io/Gitwee/jump/0Z/0ZW8H6n0vU.htm"/>
+        <rdf:li rdf:resource="https://kagura2718.github.io/Gitwee/jump/_r/_rMkzDOovJ.htm"/>
         <rdf:li rdf:resource="https://kagura2718.github.io/Gitwee/jump/DL/DL42UiX-md.htm"/>
         <rdf:li rdf:resource="https://kagura2718.github.io/Gitwee/jump/8U/8UGwo7HYtt.htm"/>
         <rdf:li rdf:resource="https://kagura2718.github.io/Gitwee/jump/yK/yK1FDMgQU3.htm"/>
@@ -27,7 +28,6 @@
         <rdf:li rdf:resource="https://kagura2718.github.io/Gitwee/jump/eC/eCmEuwQXzd.htm"/>
         <rdf:li rdf:resource="https://kagura2718.github.io/Gitwee/jump/Js/JsDKJ-5vWO.htm"/>
         <rdf:li rdf:resource="https://kagura2718.github.io/Gitwee/jump/kg/kgMUBqTnyU.htm"/>
-        <rdf:li rdf:resource="https://kagura2718.github.io/Gitwee/jump/Y8/Y8km5mHgwI.htm"/>
       </rdf:Seq>
     </items>
   </channel>
@@ -37,7 +37,7 @@
     <description>
         日記,つぶやき,雑記帳,モンハンNow,モンハンNow</description>
     <dc:creator>e神楽 &lt;kagura2718@gmail.com&gt;</dc:creator>
-    <dc:date>2026-12-24T08:24:01.39Z</dc:date>
+    <dc:date>2026-12-24T13:48:42.10Z</dc:date>
   </item>
   <item rdf:about="https://kagura2718.github.io/Gitwee/jump/0Z/0ZW8H6n0vU.htm">
     <title>[モンハンNow] 2026-12-24 こいつ (ディノバルド亜種の防具) は攻撃境地と攻撃活性が同時についてる。  ダイショウザザ ...</title>
@@ -45,7 +45,15 @@
     <description>
         日記,つぶやき,雑記帳,モンハンNow,モンハンNow</description>
     <dc:creator>e神楽 &lt;kagura2718@gmail.com&gt;</dc:creator>
-    <dc:date>2026-12-24T08:24:01.39Z</dc:date>
+    <dc:date>2026-12-24T08:34:29.00Z</dc:date>
+  </item>
+  <item rdf:about="https://kagura2718.github.io/Gitwee/jump/_r/_rMkzDOovJ.htm">
+    <title>[Web] [国際] 2026-12-24 台湾の前総統の蔡英文か  ☺️   つい、うっかり日本の妖怪みたいなおばあちゃんと比較してし ...</title>
+    <link>https://kagura2718.github.io/Gitwee/jump/_r/_rMkzDOovJ.htm</link>
+    <description>
+        日記,つぶやき,雑記帳,Web,国際,Web,国際</description>
+    <dc:creator>e神楽 &lt;kagura2718@gmail.com&gt;</dc:creator>
+    <dc:date>2026-12-24T02:42:59.00Z</dc:date>
   </item>
   <item rdf:about="https://kagura2718.github.io/Gitwee/jump/DL/DL42UiX-md.htm">
     <title>[料理] 2026-12-23 バター醤油風味のトンテキといたしましょう 🍺 </title>
@@ -182,13 +190,5 @@
         日記,つぶやき,雑記帳,アニメ,薬屋のひとりごと,アニメ,薬屋のひとりごと</description>
     <dc:creator>e神楽 &lt;kagura2718@gmail.com&gt;</dc:creator>
     <dc:date>2026-12-20T13:01:12.00Z</dc:date>
-  </item>
-  <item rdf:about="https://kagura2718.github.io/Gitwee/jump/Y8/Y8km5mHgwI.htm">
-    <title>[Web] 2026-12-20 動画中でも言及されてるけど、あのディズニーのダンスお姉さんみたいな雰囲気だ。これは人気はある ...</title>
-    <link>https://kagura2718.github.io/Gitwee/jump/Y8/Y8km5mHgwI.htm</link>
-    <description>
-        日記,つぶやき,雑記帳,Web,Web</description>
-    <dc:creator>e神楽 &lt;kagura2718@gmail.com&gt;</dc:creator>
-    <dc:date>2026-12-20T13:43:57.00Z</dc:date>
   </item>
 </rdf:RDF>
