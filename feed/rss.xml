@@ -4,11 +4,13 @@
     <title>山旅と AR と一人旅と</title>
     <link>https://kagura2718.github.io/</link>
     <description>登山,生活,PokémonGo,Ingress,時事,日常,スポーツ,ランニング,自転車,ゲーム,位置ゲーム,ネットwatch,炎上,北陸,雪国</description>
-    <dc:date>2026-12-27T08:01:41.30Z</dc:date>
+    <dc:date>2026-12-27T12:27:56.13Z</dc:date>
     <dc:language>ja</dc:language>
     <items>
       <rdf:Seq>
         <rdf:li rdf:resource="https://kagura2718.github.io/Diary/essay/2026/2026-12-27-a56da.htm"/>
+          <rdf:li rdf:resource="https://kagura2718.github.io/Gitwee/timeline/2026/12/27#7tLgRkw3zs"/>
+          <rdf:li rdf:resource="https://kagura2718.github.io/Gitwee/timeline/2026/12/27#jaC_ZeUKKP"/>
           <rdf:li rdf:resource="https://kagura2718.github.io/Gitwee/timeline/2026/12/25#zVySXPgbKi"/>
           <rdf:li rdf:resource="https://kagura2718.github.io/Diary/essay/2026/2026-12-27.htm"/>
           <rdf:li rdf:resource="https://kagura2718.github.io/Diary/essay/2026/2026-12-26.htm"/>
@@ -26,8 +28,6 @@
           <rdf:li rdf:resource="https://kagura2718.github.io/Gitwee/timeline/2026/12/24#hBf87gLny9"/>
           <rdf:li rdf:resource="https://kagura2718.github.io/Gitwee/timeline/2026/12/24#-LBGHTYOuR"/>
           <rdf:li rdf:resource="https://kagura2718.github.io/Gitwee/timeline/2026/12/23#UcbJxq9H8h"/>
-          <rdf:li rdf:resource="https://kagura2718.github.io/Gitwee/timeline/2026/12/23#Nq4FIvXyH5"/>
-          <rdf:li rdf:resource="https://kagura2718.github.io/Gitwee/timeline/2026/12/23#_voLHkxdH1"/>
         </rdf:Seq>
     </items>
   </channel>
@@ -37,7 +37,23 @@
       <description>
         <![CDATA[日記,随筆,簡約版,モンハンNow,モンハンNow]]></description>
       <dc:creator>e神楽 &lt;kagura2718@gmail.com&gt;</dc:creator>
-      <dc:date>2026-12-27T08:01:41.30Z</dc:date>
+      <dc:date>2026-12-27T12:27:56.13Z</dc:date>
+    </item>
+    <item rdf:about="https://kagura2718.github.io/Gitwee/timeline/2026/12/27#7tLgRkw3zs">
+      <title>[Web] [時事] [九州] 2026-12-27 うわぁ… 東国原氏が当選確実 宮崎県知事選 - Yahoo!ニュース</title>
+      <link>https://kagura2718.github.io/Gitwee/timeline/2026/12/27#7tLgRkw3zs</link>
+      <description>
+        <![CDATA[日記,つぶやき,雑記帳,Web,時事,九州,Web,時事,九州]]></description>
+      <dc:creator>e神楽 &lt;kagura2718@gmail.com&gt;</dc:creator>
+      <dc:date>2026-12-27T07:30:43.00Z</dc:date>
+    </item>
+    <item rdf:about="https://kagura2718.github.io/Gitwee/timeline/2026/12/27#jaC_ZeUKKP">
+      <title>[Web] [グレートトラバース] 2026-12-27 やっぱり台湾でも雪は降るよねぇ。 ❄️ </title>
+      <link>https://kagura2718.github.io/Gitwee/timeline/2026/12/27#jaC_ZeUKKP</link>
+      <description>
+        <![CDATA[日記,つぶやき,雑記帳,Web,グレートトラバース,Web,グレートトラバース]]></description>
+      <dc:creator>e神楽 &lt;kagura2718@gmail.com&gt;</dc:creator>
+      <dc:date>2026-12-27T00:39:39.00Z</dc:date>
     </item>
     <item rdf:about="https://kagura2718.github.io/Gitwee/timeline/2026/12/25#zVySXPgbKi">
       <title>[女性] [薬屋のひとりごと] [音楽] 2026-12-25 女性ボーカルで『春が灯り』を聞いてみたいが、未だ、そんなによいのは聴けていない。そこそこ上手 ...</title>
@@ -174,21 +190,5 @@
         <![CDATA[日記,つぶやき,雑記帳,料理,料理]]></description>
       <dc:creator>e神楽 &lt;kagura2718@gmail.com&gt;</dc:creator>
       <dc:date>2026-12-23T23:31:24.00Z</dc:date>
-    </item>
-    <item rdf:about="https://kagura2718.github.io/Gitwee/timeline/2026/12/23#Nq4FIvXyH5">
-      <title>[Web] [サッカー] [女性] 2026-12-23 おおーう。女子サッカーもなかなかやるでなぁ。 </title>
-      <link>https://kagura2718.github.io/Gitwee/timeline/2026/12/23#Nq4FIvXyH5</link>
-      <description>
-        <![CDATA[日記,つぶやき,雑記帳,Web,サッカー,女性,Web,サッカー,女性]]></description>
-      <dc:creator>e神楽 &lt;kagura2718@gmail.com&gt;</dc:creator>
-      <dc:date>2026-12-23T21:27:25.00Z</dc:date>
-    </item>
-    <item rdf:about="https://kagura2718.github.io/Gitwee/timeline/2026/12/23#_voLHkxdH1">
-      <title>[モンハンNow] 2026-12-23 ようやっと整っていた。  これも当たり枠があるのか？分からん。 </title>
-      <link>https://kagura2718.github.io/Gitwee/timeline/2026/12/23#_voLHkxdH1</link>
-      <description>
-        <![CDATA[日記,つぶやき,雑記帳,モンハンNow,モンハンNow]]></description>
-      <dc:creator>e神楽 &lt;kagura2718@gmail.com&gt;</dc:creator>
-      <dc:date>2026-12-23T20:53:05.00Z</dc:date>
     </item>
   </rdf:RDF>
