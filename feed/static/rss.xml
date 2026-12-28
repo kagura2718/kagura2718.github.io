@@ -4,7 +4,7 @@
     <title>山旅と AR と一人旅と</title>
     <link>https://kagura2718.github.io/</link>
     <description>登山,生活,PokémonGo,Ingress,時事,日常,スポーツ,ランニング,自転車,ゲーム,位置ゲーム,ネットwatch,炎上,北陸,雪国</description>
-    <dc:date>2026-12-28T12:14:20.99Z</dc:date>
+    <dc:date>2026-12-28T13:07:20.53Z</dc:date>
     <dc:language>ja</dc:language>
     <items>
       <rdf:Seq>
@@ -13,6 +13,7 @@
         <rdf:li rdf:resource="https://kagura2718.github.io/Gitwee/jump/0I/0IpFrAz-5t.htm"/>
         <rdf:li rdf:resource="https://kagura2718.github.io/Gitwee/jump/-0/-0k1HjQNyh.htm"/>
         <rdf:li rdf:resource="https://kagura2718.github.io/Gitwee/jump/fB/fBj-FagRfu.htm"/>
+        <rdf:li rdf:resource="https://kagura2718.github.io/Gitwee/jump/Bf/Bfej6oSNMP.htm"/>
         <rdf:li rdf:resource="https://kagura2718.github.io/Gitwee/jump/w8/w8RiezIE0r.htm"/>
         <rdf:li rdf:resource="https://kagura2718.github.io/Gitwee/jump/Yf/YfzAjn_CzS.htm"/>
         <rdf:li rdf:resource="https://kagura2718.github.io/Gitwee/jump/N2/N2fXWk7TIM.htm"/>
@@ -27,7 +28,6 @@
         <rdf:li rdf:resource="https://kagura2718.github.io/Gitwee/jump/zj/zjF4VxoX31.htm"/>
         <rdf:li rdf:resource="https://kagura2718.github.io/Gitwee/jump/Ku/Kulsq96lsN.htm"/>
         <rdf:li rdf:resource="https://kagura2718.github.io/Gitwee/jump/Uz/Uzb_i4hNUL.htm"/>
-        <rdf:li rdf:resource="https://kagura2718.github.io/Gitwee/jump/75/75cR5kcw1o.htm"/>
       </rdf:Seq>
     </items>
   </channel>
@@ -37,7 +37,7 @@
     <description>
         日記,つぶやき,雑記帳,モンハンNow,モンハンNow</description>
     <dc:creator>e神楽 &lt;kagura2718@gmail.com&gt;</dc:creator>
-    <dc:date>2026-12-28T12:14:20.99Z</dc:date>
+    <dc:date>2026-12-28T13:07:20.53Z</dc:date>
   </item>
   <item rdf:about="https://kagura2718.github.io/Gitwee/jump/US/USzawehWHp.htm">
     <title>[ポケモンgo] 2026-12-28 先週は 57km  を？今回は月曜の朝に出た。</title>
@@ -45,7 +45,7 @@
     <description>
         日記,つぶやき,雑記帳,ポケモンgo,ポケモンgo</description>
     <dc:creator>e神楽 &lt;kagura2718@gmail.com&gt;</dc:creator>
-    <dc:date>2026-12-28T12:14:20.99Z</dc:date>
+    <dc:date>2026-12-28T13:07:20.53Z</dc:date>
   </item>
   <item rdf:about="https://kagura2718.github.io/Gitwee/jump/0I/0IpFrAz-5t.htm">
     <title>[登山] [グレートトラバース] 2026-12-28 お、やっぱり登山者はいる。これは台湾の若い三人組だったらしい。トレランスタイル。  読める… ...</title>
@@ -53,7 +53,7 @@
     <description>
         日記,つぶやき,雑記帳,登山,グレートトラバース,登山,グレートトラバース</description>
     <dc:creator>e神楽 &lt;kagura2718@gmail.com&gt;</dc:creator>
-    <dc:date>2026-12-28T12:14:20.99Z</dc:date>
+    <dc:date>2026-12-28T12:57:45.00Z</dc:date>
   </item>
   <item rdf:about="https://kagura2718.github.io/Gitwee/jump/-0/-0k1HjQNyh.htm">
     <title>[料理] 2026-12-28 キムチ炒飯としよう </title>
@@ -70,6 +70,14 @@
         日記,つぶやき,雑記帳,Web,炎上,Web,炎上</description>
     <dc:creator>e神楽 &lt;kagura2718@gmail.com&gt;</dc:creator>
     <dc:date>2026-12-28T06:02:18.00Z</dc:date>
+  </item>
+  <item rdf:about="https://kagura2718.github.io/Gitwee/jump/Bf/Bfej6oSNMP.htm">
+    <title>[ポケモンgo] 2026-12-28 本日のリモート交換はこれか… </title>
+    <link>https://kagura2718.github.io/Gitwee/jump/Bf/Bfej6oSNMP.htm</link>
+    <description>
+        日記,つぶやき,雑記帳,ポケモンgo,ポケモンgo</description>
+    <dc:creator>e神楽 &lt;kagura2718@gmail.com&gt;</dc:creator>
+    <dc:date>2026-12-28T01:36:30.00Z</dc:date>
   </item>
   <item rdf:about="https://kagura2718.github.io/Gitwee/jump/w8/w8RiezIE0r.htm">
     <title>[Web] [時事] [九州] 2026-12-27 うわぁ… 東国原氏が当選確実 宮崎県知事選 - Yahoo!ニュース 現職相手に、大差だったのか。 </title>
@@ -182,13 +190,5 @@
         日記,つぶやき,雑記帳,Web,炎上,富山,Web,炎上,富山</description>
     <dc:creator>e神楽 &lt;kagura2718@gmail.com&gt;</dc:creator>
     <dc:date>2026-12-25T16:17:01.00Z</dc:date>
-  </item>
-  <item rdf:about="https://kagura2718.github.io/Gitwee/jump/75/75cR5kcw1o.htm">
-    <title>[ポケモンgo] 2026-12-24 やべぇ… 忘れてた。 😂 わりぃな。 😂 </title>
-    <link>https://kagura2718.github.io/Gitwee/jump/75/75cR5kcw1o.htm</link>
-    <description>
-        日記,つぶやき,雑記帳,ポケモンgo,ポケモンgo</description>
-    <dc:creator>e神楽 &lt;kagura2718@gmail.com&gt;</dc:creator>
-    <dc:date>2026-12-25T00:31:58.00Z</dc:date>
   </item>
 </rdf:RDF>
