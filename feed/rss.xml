@@ -4,13 +4,18 @@
     <title>山旅と AR と一人旅と</title>
     <link>https://kagura2718.github.io/</link>
     <description>登山,生活,PokémonGo,Ingress,時事,日常,スポーツ,ランニング,自転車,ゲーム,位置ゲーム,ネットwatch,炎上,北陸,雪国</description>
-    <dc:date>2026-12-28T03:57:17.31Z</dc:date>
+    <dc:date>2026-12-28T12:14:20.99Z</dc:date>
     <dc:language>ja</dc:language>
     <items>
       <rdf:Seq>
-        <rdf:li rdf:resource="https://kagura2718.github.io/Gitwee/timeline/2026/12/28#scbkcwGuKt"/>
+        <rdf:li rdf:resource="https://kagura2718.github.io/Gitwee/timeline/2026/12/28#_qwrYXoCXj"/>
+          <rdf:li rdf:resource="https://kagura2718.github.io/Gitwee/timeline/2026/12/28#scbkcwGuKt"/>
+          <rdf:li rdf:resource="https://kagura2718.github.io/Gitwee/timeline/2026/12/28#NplBmm45ig"/>
+          <rdf:li rdf:resource="https://kagura2718.github.io/Gitwee/timeline/2026/12/28#WZYa6hm6lR"/>
+          <rdf:li rdf:resource="https://kagura2718.github.io/Gitwee/timeline/2026/12/28#e1UvWujigi"/>
           <rdf:li rdf:resource="https://kagura2718.github.io/Gitwee/timeline/2026/12/27#7tLgRkw3zs"/>
           <rdf:li rdf:resource="https://kagura2718.github.io/Diary/essay/2026/2026-12-27-a56da.htm"/>
+          <rdf:li rdf:resource="https://kagura2718.github.io/Gitwee/timeline/2026/12/28#JwqmY6SBGj"/>
           <rdf:li rdf:resource="https://kagura2718.github.io/Gitwee/timeline/2026/12/27#jaC_ZeUKKP"/>
           <rdf:li rdf:resource="https://kagura2718.github.io/Gitwee/timeline/2026/12/27#XHJhgigD2n"/>
           <rdf:li rdf:resource="https://kagura2718.github.io/Gitwee/timeline/2026/12/25#zVySXPgbKi"/>
@@ -23,21 +28,48 @@
           <rdf:li rdf:resource="https://kagura2718.github.io/Gitwee/timeline/2026/12/25#aUi_hL7ssP"/>
           <rdf:li rdf:resource="https://kagura2718.github.io/Gitwee/timeline/2026/12/26#cDrpkJO8oo"/>
           <rdf:li rdf:resource="https://kagura2718.github.io/Gitwee/timeline/2026/12/24#DQ23rG6Yx6"/>
-          <rdf:li rdf:resource="https://kagura2718.github.io/Gitwee/timeline/2026/12/25#4Ty4-BDQsf"/>
-          <rdf:li rdf:resource="https://kagura2718.github.io/Gitwee/timeline/2026/12/24#Q20Y4yfq4d"/>
-          <rdf:li rdf:resource="https://kagura2718.github.io/Gitwee/timeline/2026/12/24#wNfLUe5qOM"/>
-          <rdf:li rdf:resource="https://kagura2718.github.io/Gitwee/timeline/2026/12/24#RxI9Aw-pFP"/>
-          <rdf:li rdf:resource="https://kagura2718.github.io/Gitwee/timeline/2026/12/24#hBf87gLny9"/>
         </rdf:Seq>
     </items>
   </channel>
-  <item rdf:about="https://kagura2718.github.io/Gitwee/timeline/2026/12/28#scbkcwGuKt">
+  <item rdf:about="https://kagura2718.github.io/Gitwee/timeline/2026/12/28#_qwrYXoCXj">
+      <title>[モンハンNow] 2026-12-28 絶対に強くなってる。前のイベントのときは、こんなにギリにならなかった… </title>
+      <link>https://kagura2718.github.io/Gitwee/timeline/2026/12/28#_qwrYXoCXj</link>
+      <description>
+        <![CDATA[日記,つぶやき,雑記帳,モンハンNow,モンハンNow]]></description>
+      <dc:creator>e神楽 &lt;kagura2718@gmail.com&gt;</dc:creator>
+      <dc:date>2026-12-28T12:14:20.99Z</dc:date>
+    </item>
+    <item rdf:about="https://kagura2718.github.io/Gitwee/timeline/2026/12/28#scbkcwGuKt">
       <title>[ポケモンgo] 2026-12-28 先週は 57km  を？今回は月曜の朝に出た。</title>
       <link>https://kagura2718.github.io/Gitwee/timeline/2026/12/28#scbkcwGuKt</link>
       <description>
         <![CDATA[日記,つぶやき,雑記帳,ポケモンgo,ポケモンgo]]></description>
       <dc:creator>e神楽 &lt;kagura2718@gmail.com&gt;</dc:creator>
-      <dc:date>2026-12-28T03:57:17.31Z</dc:date>
+      <dc:date>2026-12-28T12:14:20.99Z</dc:date>
+    </item>
+    <item rdf:about="https://kagura2718.github.io/Gitwee/timeline/2026/12/28#NplBmm45ig">
+      <title>[登山] [グレートトラバース] 2026-12-28 お、やっぱり登山者はいる。これは台湾の若い三人組だったらしい。トレランスタイル。  読める… ...</title>
+      <link>https://kagura2718.github.io/Gitwee/timeline/2026/12/28#NplBmm45ig</link>
+      <description>
+        <![CDATA[日記,つぶやき,雑記帳,登山,グレートトラバース,登山,グレートトラバース]]></description>
+      <dc:creator>e神楽 &lt;kagura2718@gmail.com&gt;</dc:creator>
+      <dc:date>2026-12-28T12:14:20.99Z</dc:date>
+    </item>
+    <item rdf:about="https://kagura2718.github.io/Gitwee/timeline/2026/12/28#WZYa6hm6lR">
+      <title>[料理] 2026-12-28 キムチ炒飯としよう </title>
+      <link>https://kagura2718.github.io/Gitwee/timeline/2026/12/28#WZYa6hm6lR</link>
+      <description>
+        <![CDATA[日記,つぶやき,雑記帳,料理,料理]]></description>
+      <dc:creator>e神楽 &lt;kagura2718@gmail.com&gt;</dc:creator>
+      <dc:date>2026-12-28T10:29:51.00Z</dc:date>
+    </item>
+    <item rdf:about="https://kagura2718.github.io/Gitwee/timeline/2026/12/28#e1UvWujigi">
+      <title>[Web] [炎上] 2026-12-28 また、いわゆる危険運転動画だけど、ちらっと見ただけで、金沢 (で、たぶん 8 号のどっか)  ...</title>
+      <link>https://kagura2718.github.io/Gitwee/timeline/2026/12/28#e1UvWujigi</link>
+      <description>
+        <![CDATA[日記,つぶやき,雑記帳,Web,炎上,Web,炎上]]></description>
+      <dc:creator>e神楽 &lt;kagura2718@gmail.com&gt;</dc:creator>
+      <dc:date>2026-12-28T06:02:18.00Z</dc:date>
     </item>
     <item rdf:about="https://kagura2718.github.io/Gitwee/timeline/2026/12/27#7tLgRkw3zs">
       <title>[Web] [時事] [九州] 2026-12-27 うわぁ… 東国原氏が当選確実 宮崎県知事選 - Yahoo!ニュース 現職相手に、大差だったのか。 </title>
@@ -54,6 +86,14 @@
         <![CDATA[日記,随筆,簡約版,モンハンNow,モンハンNow]]></description>
       <dc:creator>e神楽 &lt;kagura2718@gmail.com&gt;</dc:creator>
       <dc:date>2026-12-27T13:17:26.00Z</dc:date>
+    </item>
+    <item rdf:about="https://kagura2718.github.io/Gitwee/timeline/2026/12/28#JwqmY6SBGj">
+      <title>[登山] [グレートトラバース] 2026-12-28 初回を再度見直してみると、東西に横断している。南北縦断じゃないのね？ 🤔  ここからどういう ...</title>
+      <link>https://kagura2718.github.io/Gitwee/timeline/2026/12/28#JwqmY6SBGj</link>
+      <description>
+        <![CDATA[日記,つぶやき,雑記帳,登山,グレートトラバース,登山,グレートトラバース]]></description>
+      <dc:creator>e神楽 &lt;kagura2718@gmail.com&gt;</dc:creator>
+      <dc:date>2026-12-27T13:06:00.00Z</dc:date>
     </item>
     <item rdf:about="https://kagura2718.github.io/Gitwee/timeline/2026/12/27#jaC_ZeUKKP">
       <title>[Web] [グレートトラバース] 2026-12-27 やっぱり台湾でも雪は降るよねぇ。 ❄️ </title>
@@ -150,45 +190,5 @@
         <![CDATA[日記,つぶやき,雑記帳,ポケモンgo,ポケモンgo]]></description>
       <dc:creator>e神楽 &lt;kagura2718@gmail.com&gt;</dc:creator>
       <dc:date>2026-12-25T00:31:58.00Z</dc:date>
-    </item>
-    <item rdf:about="https://kagura2718.github.io/Gitwee/timeline/2026/12/25#4Ty4-BDQsf">
-      <title>[モンハンNow] 2026-12-25 武器強化の儀 鉄の双剣   レアミツネ 太刀 リーチ！     スコップ  エスピナス 太刀   </title>
-      <link>https://kagura2718.github.io/Gitwee/timeline/2026/12/25#4Ty4-BDQsf</link>
-      <description>
-        <![CDATA[日記,つぶやき,雑記帳,モンハンNow,モンハンNow]]></description>
-      <dc:creator>e神楽 &lt;kagura2718@gmail.com&gt;</dc:creator>
-      <dc:date>2026-12-24T15:35:03.00Z</dc:date>
-    </item>
-    <item rdf:about="https://kagura2718.github.io/Gitwee/timeline/2026/12/24#Q20Y4yfq4d">
-      <title>[モンハンNow] 2026-12-24 武器強化の儀 レアミツネ 太刀    あと rare6 素材が 10 ぐらいか？たぶん、火属 ...</title>
-      <link>https://kagura2718.github.io/Gitwee/timeline/2026/12/24#Q20Y4yfq4d</link>
-      <description>
-        <![CDATA[日記,つぶやき,雑記帳,モンハンNow,モンハンNow]]></description>
-      <dc:creator>e神楽 &lt;kagura2718@gmail.com&gt;</dc:creator>
-      <dc:date>2026-12-24T14:00:56.00Z</dc:date>
-    </item>
-    <item rdf:about="https://kagura2718.github.io/Gitwee/timeline/2026/12/24#wNfLUe5qOM">
-      <title>[料理] 2026-12-24 冬は刺身がうめぇぜ。売れ残りの半額もいっぱい確保できる。  最近は酢飯の作り方も覚えたので、 ...</title>
-      <link>https://kagura2718.github.io/Gitwee/timeline/2026/12/24#wNfLUe5qOM</link>
-      <description>
-        <![CDATA[日記,つぶやき,雑記帳,料理,料理]]></description>
-      <dc:creator>e神楽 &lt;kagura2718@gmail.com&gt;</dc:creator>
-      <dc:date>2026-12-24T10:29:34.00Z</dc:date>
-    </item>
-    <item rdf:about="https://kagura2718.github.io/Gitwee/timeline/2026/12/24#RxI9Aw-pFP">
-      <title>[モンハンNow] 2026-12-24 こいつ (ディノバルド亜種の防具) は攻撃境地と攻撃活性が同時についてる。  ダイショウザザ ...</title>
-      <link>https://kagura2718.github.io/Gitwee/timeline/2026/12/24#RxI9Aw-pFP</link>
-      <description>
-        <![CDATA[日記,つぶやき,雑記帳,モンハンNow,モンハンNow]]></description>
-      <dc:creator>e神楽 &lt;kagura2718@gmail.com&gt;</dc:creator>
-      <dc:date>2026-12-24T08:34:29.00Z</dc:date>
-    </item>
-    <item rdf:about="https://kagura2718.github.io/Gitwee/timeline/2026/12/24#hBf87gLny9">
-      <title>[モンハンNow] 2026-12-24 武器強化の儀 レウス操虫棍   エスピナス 片手剣  スコップ </title>
-      <link>https://kagura2718.github.io/Gitwee/timeline/2026/12/24#hBf87gLny9</link>
-      <description>
-        <![CDATA[日記,つぶやき,雑記帳,モンハンNow,モンハンNow]]></description>
-      <dc:creator>e神楽 &lt;kagura2718@gmail.com&gt;</dc:creator>
-      <dc:date>2026-12-24T06:03:56.00Z</dc:date>
     </item>
   </rdf:RDF>
