@@ -5,21 +5,30 @@
   <author>
     <name>e神楽</name>
   </author>
-  <updated>2026-12-31T21:26:25.62+09:00</updated>
+  <updated>2027-01-01T13:51:10.26+09:00</updated>
   <link rel="alternate" type="text/html" href="https://kagura2718.github.io/"/>
   <link rel="self" type="application/atom+xml" href="https://kagura2718.github.io/feed/atom.xml"/>
   <entry>
     <id>https://kagura2718.github.io/Diary/essay/index.htm</id>
     <title>随筆(長編日記)</title>
     <link rel="alternate" type="text/html" href="https://kagura2718.github.io/Diary/essay/index.htm"/>
-    <updated>2026-12-31T21:26:25.62+09:00</updated>
+    <updated>2027-01-01T13:51:10.26+09:00</updated>
     <summary>ゲーム,日記,記録,随筆,エッセイ,一人旅</summary>
+  </entry>
+  <entry>
+    <id>https://kagura2718.github.io/Gitwee/timeline/2027/01/01#BynGo3VIN9</id>
+    <title>[告知] 2027-01-01 新年、明けましておめでとうございます。 Happy new year, everyone 🎊 ...</title>
+    <link rel="alternate" type="text/html" href="https://kagura2718.github.io/Gitwee/timeline/2027/01/01#BynGo3VIN9"/>
+    <updated>2027-01-01T13:45:57.00+09:00</updated>
+    <summary type="html">&lt;p&gt;新年、明けましておめでとうございます。 Happy new year, everyone 🎊&lt;/p&gt;
+&lt;p&gt;本年もよろしくお願いします。 😁&lt;/p&gt;
+</summary>
   </entry>
   <entry>
     <id>https://kagura2718.github.io/Gitwee/timeline/2026/12/31#O0_GVOoFnM</id>
     <title>[Web] [スポーツ] [AI] 2026-12-31 ん？前に見たのは途中までだったのかな。結局、勝ったのか。こうしてみてると体の動作からシャトル ...</title>
     <link rel="alternate" type="text/html" href="https://kagura2718.github.io/Gitwee/timeline/2026/12/31#O0_GVOoFnM"/>
-    <updated>2026-12-31T21:26:25.62+09:00</updated>
+    <updated>2027-01-01T07:39:31.00+09:00</updated>
     <summary type="html">&lt;p&gt;ん？前に見たのは途中までだったのかな。結局、勝ったのか。こうしてみてると体の動作からシャトルの予測ができないから、最初から人間が不利なルールとは言えるのかなぁ。緩急をつけた部分の動画が見えない… また、どっかから流れてくるでしょう。&lt;/p&gt;
 &lt;p&gt;&lt;blockquote class=&quot;twitter-tweet&quot;&gt;&lt;p lang=&quot;ja&quot; dir=&quot;ltr&quot;&gt;バドミントン元世界1位の選手が、AIロボットと本気で対戦した結果がすごい。
 1ゲーム目は、4対21でロボットの圧勝。
@@ -33,6 +42,18 @@
 同じやり方で勝てないなら、戦い方を変える。&lt;/p&gt;&amp;mdash; 小宮 滉(Komiya Akira) AI (@komiya5395) &lt;a href=&quot;https://x.com/komiya5395/status/2138232882468696377?ref_src=twsrc%5Etfw&quot;&gt;December 30, 2026&lt;/a&gt;&lt;/blockquote&gt;
 &lt;script async src=&quot;https://platform.x.com/widgets.js&quot; charset=&quot;utf-8&quot;&gt;&lt;/script&gt;
 &lt;/p&gt;
+</summary>
+  </entry>
+  <entry>
+    <id>https://kagura2718.github.io/Gitwee/timeline/2027/01/01#Jk8w6ONTPW</id>
+    <title>[Web] [奥能登] 2027-01-01 まだ記事は読めてないけど、なんとなくの位置から察するに、金蔵のあたりと八太郎峠のあたり？八太 ...</title>
+    <link rel="alternate" type="text/html" href="https://kagura2718.github.io/Gitwee/timeline/2027/01/01#Jk8w6ONTPW"/>
+    <updated>2027-01-01T06:08:00.00+09:00</updated>
+    <summary type="html">&lt;p&gt;まだ記事は読めてないけど、なんとなくの位置から察するに、金蔵のあたりと八太郎峠のあたり？八太郎峠の方は既設の道路もまだ開通してないはずだから、相当に酷く崩落しているのだろう。&lt;/p&gt;
+&lt;p&gt;&lt;blockquote class=&quot;twitter-tweet&quot;&gt;&lt;p lang=&quot;ja&quot; dir=&quot;ltr&quot;&gt;輪島、珠洲に長距離トンネル３本新設　石川県が被災の道路網強化
+https://t.co/bEyC0JqYhi&lt;/p&gt;&amp;mdash; 北國新聞・富山新聞 (@hokkokushimbun) &lt;a href=&quot;https://x.com/hokkokushimbun/status/2138743411100488002?ref_src=twsrc%5Etfw&quot;&gt;December 31, 2026&lt;/a&gt;&lt;/blockquote&gt;
+&lt;script async src=&quot;https://platform.x.com/widgets.js&quot; charset=&quot;utf-8&quot;&gt;&lt;/script&gt;
+ふーん、そうすると、町野から珠洲方面 (飯田) に抜けるときは大谷ループの辺りを抜けるのが最短。で、その大谷峠もまだ不通なので… 交通の確保とかよりも雇用の確保が目的の、いつものやつかもしれない。&lt;/p&gt;
 </summary>
   </entry>
   <entry>
@@ -300,27 +321,6 @@ X の仕様が変化したかね？ちょっとしばらくいじって試して
 &lt;a target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot; href=&quot;/MyContents2026/2026-12-28/xCtBEKPahb_dG1LI/eed9bfcd26920345a6e5b699ba0fce31.jpg&quot;&gt;&lt;img src=&quot;/MyContents2026/2026-12-28/xCtBEKPahb_dG1LI/eed9bfcd26920345a6e5b699ba0fce31.jpg&quot; alt=&quot;&quot; title=&quot;G7-5&quot; style=&quot;max-width: 100%;&quot;&gt;&lt;/a&gt;
 &lt;a target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot; href=&quot;/MyContents2026/2026-12-28/xCtBEKPahb_dG1LI/581d58e8957805f67b3d407b5c1b27c1.jpg&quot;&gt;&lt;img src=&quot;/MyContents2026/2026-12-28/xCtBEKPahb_dG1LI/581d58e8957805f67b3d407b5c1b27c1.jpg&quot; alt=&quot;&quot; title=&quot;G8-1&quot; style=&quot;max-width: 100%;&quot;&gt;&lt;/a&gt;
 &lt;a target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot; href=&quot;/MyContents2026/2026-12-28/xCtBEKPahb_dG1LI/809c682c3cbbd6de969c1c22148d3aa6.jpg&quot;&gt;&lt;img src=&quot;/MyContents2026/2026-12-28/xCtBEKPahb_dG1LI/809c682c3cbbd6de969c1c22148d3aa6.jpg&quot; alt=&quot;&quot; title=&quot;G8-2&quot; style=&quot;max-width: 100%;&quot;&gt;&lt;/a&gt;&lt;/p&gt;
-</summary>
-  </entry>
-  <entry>
-    <id>https://kagura2718.github.io/Gitwee/timeline/2026/12/28#_qwrYXoCXj</id>
-    <title>[モンハンNow] 2026-12-28 絶対に強くなってる。前のイベントのときは、こんなにギリにならなかった… </title>
-    <link rel="alternate" type="text/html" href="https://kagura2718.github.io/Gitwee/timeline/2026/12/28#_qwrYXoCXj"/>
-    <updated>2026-12-29T09:20:24.00+09:00</updated>
-    <summary type="html">&lt;p&gt;絶対に強くなってる。前のイベントのときは、こんなにギリにならなかった…&lt;/p&gt;
-
-&lt;p&gt;&lt;a target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot; href=&quot;/MyContents2026/2026-12-28/_qwrYXoCXj5mExmU/97d8b878e6388e9f852a8e4db8f3211e.jpg&quot;&gt;&lt;img src=&quot;/MyContents2026/2026-12-28/_qwrYXoCXj5mExmU/97d8b878e6388e9f852a8e4db8f3211e.jpg&quot; alt=&quot;&quot; style=&quot;max-width: 100%;&quot;&gt;&lt;/a&gt;&lt;/p&gt;
-</summary>
-  </entry>
-  <entry>
-    <id>https://kagura2718.github.io/Gitwee/timeline/2026/12/28#scbkcwGuKt</id>
-    <title>[ポケモンgo] 2026-12-28 先週は 57km  を？今回は月曜の朝に出た。</title>
-    <link rel="alternate" type="text/html" href="https://kagura2718.github.io/Gitwee/timeline/2026/12/28#scbkcwGuKt"/>
-    <updated>2026-12-28T23:25:45.00+09:00</updated>
-    <summary type="html">&lt;p&gt;先週は 57km&lt;/p&gt;
-
-&lt;p&gt;&lt;a target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot; href=&quot;/MyContents2026/2026-12-28/scbkcwGuKtn2Ayw0/0b863ec588be0543d67d4c7c85b64eb7.jpg&quot;&gt;&lt;img src=&quot;/MyContents2026/2026-12-28/scbkcwGuKtn2Ayw0/0b863ec588be0543d67d4c7c85b64eb7.jpg&quot; alt=&quot;&quot; style=&quot;max-width: 100%;&quot;&gt;&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;を？今回は月曜の朝に出た。&lt;/p&gt;
 </summary>
   </entry>
 </feed>

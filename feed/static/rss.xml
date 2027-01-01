@@ -4,12 +4,14 @@
     <title>山旅と AR と一人旅と</title>
     <link>https://kagura2718.github.io/</link>
     <description>登山,生活,PokémonGo,Ingress,時事,日常,スポーツ,ランニング,自転車,ゲーム,位置ゲーム,ネットwatch,炎上,北陸,雪国</description>
-    <dc:date>2026-12-31T12:26:25.62Z</dc:date>
+    <dc:date>2027-01-01T04:51:10.26Z</dc:date>
     <dc:language>ja</dc:language>
     <items>
       <rdf:Seq>
         <rdf:li rdf:resource="https://kagura2718.github.io/Gitwee/jump/9Q/9QUJzq_pcK.htm"/>
+        <rdf:li rdf:resource="https://kagura2718.github.io/Gitwee/jump/WP/WPGHp6xb0D.htm"/>
         <rdf:li rdf:resource="https://kagura2718.github.io/Gitwee/jump/lK/lKWHXuh6GO.htm"/>
+        <rdf:li rdf:resource="https://kagura2718.github.io/Gitwee/jump/9U/9UK8ZHBXKG.htm"/>
         <rdf:li rdf:resource="https://kagura2718.github.io/Gitwee/jump/QX/QXiLzSEXnL.htm"/>
         <rdf:li rdf:resource="https://kagura2718.github.io/Gitwee/jump/Je/Je3nyT5cbA.htm"/>
         <rdf:li rdf:resource="https://kagura2718.github.io/Gitwee/jump/p5/p5QRSKGuGh.htm"/>
@@ -26,8 +28,6 @@
         <rdf:li rdf:resource="https://kagura2718.github.io/Gitwee/jump/Yd/YdWTXcYA3i.htm"/>
         <rdf:li rdf:resource="https://kagura2718.github.io/Gitwee/jump/VQ/VQENhP_N7Q.htm"/>
         <rdf:li rdf:resource="https://kagura2718.github.io/Gitwee/jump/PO/POsTjw3Iwu.htm"/>
-        <rdf:li rdf:resource="https://kagura2718.github.io/Gitwee/jump/-i/-ilA1d8yTk.htm"/>
-        <rdf:li rdf:resource="https://kagura2718.github.io/Gitwee/jump/US/USzawehWHp.htm"/>
       </rdf:Seq>
     </items>
   </channel>
@@ -39,13 +39,29 @@
     <dc:creator>e神楽 &lt;kagura2718@gmail.com&gt;</dc:creator>
     <dc:date>2025-10-02T22:49:36.00Z</dc:date>
   </item>
+  <item rdf:about="https://kagura2718.github.io/Gitwee/jump/WP/WPGHp6xb0D.htm">
+    <title>[告知] 2027-01-01 新年、明けましておめでとうございます。 Happy new year, everyone 🎊 ...</title>
+    <link>https://kagura2718.github.io/Gitwee/jump/WP/WPGHp6xb0D.htm</link>
+    <description>
+        日記,つぶやき,雑記帳,告知,告知</description>
+    <dc:creator>e神楽 &lt;kagura2718@gmail.com&gt;</dc:creator>
+    <dc:date>2027-01-01T04:45:57.00Z</dc:date>
+  </item>
   <item rdf:about="https://kagura2718.github.io/Gitwee/jump/lK/lKWHXuh6GO.htm">
     <title>[Web] [スポーツ] [AI] 2026-12-31 ん？前に見たのは途中までだったのかな。結局、勝ったのか。こうしてみてると体の動作からシャトル ...</title>
     <link>https://kagura2718.github.io/Gitwee/jump/lK/lKWHXuh6GO.htm</link>
     <description>
         日記,つぶやき,雑記帳,Web,スポーツ,AI,Web,スポーツ,AI</description>
     <dc:creator>e神楽 &lt;kagura2718@gmail.com&gt;</dc:creator>
-    <dc:date>2026-12-31T12:26:25.62Z</dc:date>
+    <dc:date>2026-12-31T22:39:31.00Z</dc:date>
+  </item>
+  <item rdf:about="https://kagura2718.github.io/Gitwee/jump/9U/9UK8ZHBXKG.htm">
+    <title>[Web] [奥能登] 2027-01-01 まだ記事は読めてないけど、なんとなくの位置から察するに、金蔵のあたりと八太郎峠のあたり？八太 ...</title>
+    <link>https://kagura2718.github.io/Gitwee/jump/9U/9UK8ZHBXKG.htm</link>
+    <description>
+        日記,つぶやき,雑記帳,Web,奥能登,Web,奥能登</description>
+    <dc:creator>e神楽 &lt;kagura2718@gmail.com&gt;</dc:creator>
+    <dc:date>2026-12-31T21:08:00.00Z</dc:date>
   </item>
   <item rdf:about="https://kagura2718.github.io/Gitwee/jump/QX/QXiLzSEXnL.htm">
     <title>[生活] 2026-12-31 今年一年</title>
@@ -174,21 +190,5 @@
         日記,つぶやき,雑記帳,モンハンNow,モンハンNow</description>
     <dc:creator>e神楽 &lt;kagura2718@gmail.com&gt;</dc:creator>
     <dc:date>2026-12-29T03:39:49.00Z</dc:date>
-  </item>
-  <item rdf:about="https://kagura2718.github.io/Gitwee/jump/-i/-ilA1d8yTk.htm">
-    <title>[モンハンNow] 2026-12-28 絶対に強くなってる。前のイベントのときは、こんなにギリにならなかった… </title>
-    <link>https://kagura2718.github.io/Gitwee/jump/-i/-ilA1d8yTk.htm</link>
-    <description>
-        日記,つぶやき,雑記帳,モンハンNow,モンハンNow</description>
-    <dc:creator>e神楽 &lt;kagura2718@gmail.com&gt;</dc:creator>
-    <dc:date>2026-12-29T00:20:24.00Z</dc:date>
-  </item>
-  <item rdf:about="https://kagura2718.github.io/Gitwee/jump/US/USzawehWHp.htm">
-    <title>[ポケモンgo] 2026-12-28 先週は 57km  を？今回は月曜の朝に出た。</title>
-    <link>https://kagura2718.github.io/Gitwee/jump/US/USzawehWHp.htm</link>
-    <description>
-        日記,つぶやき,雑記帳,ポケモンgo,ポケモンgo</description>
-    <dc:creator>e神楽 &lt;kagura2718@gmail.com&gt;</dc:creator>
-    <dc:date>2026-12-28T14:25:45.00Z</dc:date>
   </item>
 </rdf:RDF>
