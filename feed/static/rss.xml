@@ -4,10 +4,12 @@
     <title>山旅と AR と一人旅と</title>
     <link>https://kagura2718.github.io/</link>
     <description>登山,生活,PokémonGo,Ingress,時事,日常,スポーツ,ランニング,自転車,ゲーム,位置ゲーム,ネットwatch,炎上,北陸,雪国</description>
-    <dc:date>2027-01-01T04:51:10.26Z</dc:date>
+    <dc:date>2027-01-02T02:43:04.83Z</dc:date>
     <dc:language>ja</dc:language>
     <items>
       <rdf:Seq>
+        <rdf:li rdf:resource="https://kagura2718.github.io/Gitwee/jump/YL/YLjEKAvVLJ.htm"/>
+        <rdf:li rdf:resource="https://kagura2718.github.io/Gitwee/jump/Y_/Y_7aLccBfj.htm"/>
         <rdf:li rdf:resource="https://kagura2718.github.io/Gitwee/jump/9Q/9QUJzq_pcK.htm"/>
         <rdf:li rdf:resource="https://kagura2718.github.io/Gitwee/jump/WP/WPGHp6xb0D.htm"/>
         <rdf:li rdf:resource="https://kagura2718.github.io/Gitwee/jump/lK/lKWHXuh6GO.htm"/>
@@ -26,11 +28,25 @@
         <rdf:li rdf:resource="https://kagura2718.github.io/Gitwee/jump/Be/Beh9KmNyed.htm"/>
         <rdf:li rdf:resource="https://kagura2718.github.io/Gitwee/jump/HW/HWs6EksbCX.htm"/>
         <rdf:li rdf:resource="https://kagura2718.github.io/Gitwee/jump/Yd/YdWTXcYA3i.htm"/>
-        <rdf:li rdf:resource="https://kagura2718.github.io/Gitwee/jump/VQ/VQENhP_N7Q.htm"/>
-        <rdf:li rdf:resource="https://kagura2718.github.io/Gitwee/jump/PO/POsTjw3Iwu.htm"/>
       </rdf:Seq>
     </items>
   </channel>
+  <item rdf:about="https://kagura2718.github.io/Gitwee/jump/YL/YLjEKAvVLJ.htm">
+    <title>[Web] [炎上] [国際] 2027-01-02 すっげぇや。スケールが違う。 😲   まだ速報段階の情報だから、どうなるかなぁ。</title>
+    <link>https://kagura2718.github.io/Gitwee/jump/YL/YLjEKAvVLJ.htm</link>
+    <description>
+        日記,つぶやき,雑記帳,Web,炎上,国際,Web,炎上,国際</description>
+    <dc:creator>e神楽 &lt;kagura2718@gmail.com&gt;</dc:creator>
+    <dc:date>2027-01-02T02:43:04.83Z</dc:date>
+  </item>
+  <item rdf:about="https://kagura2718.github.io/Gitwee/jump/Y_/Y_7aLccBfj.htm">
+    <title>[アニメ] [薬屋のひとりごと] 2027-01-02 さすがに無理あるよなぁ。さすがはラノベ  傾国の美女、ならぬ、傾国の壬氏が二人もいるなんてね ...</title>
+    <link>https://kagura2718.github.io/Gitwee/jump/Y_/Y_7aLccBfj.htm</link>
+    <description>
+        日記,つぶやき,雑記帳,アニメ,薬屋のひとりごと,アニメ,薬屋のひとりごと</description>
+    <dc:creator>e神楽 &lt;kagura2718@gmail.com&gt;</dc:creator>
+    <dc:date>2027-01-01T12:14:57.00Z</dc:date>
+  </item>
   <item rdf:about="https://kagura2718.github.io/Gitwee/jump/9Q/9QUJzq_pcK.htm">
     <title>随筆(長編日記)</title>
     <link>https://kagura2718.github.io/Gitwee/jump/9Q/9QUJzq_pcK.htm</link>
@@ -174,21 +190,5 @@
         日記,随筆,簡約版,モンハンNow,モンハンNow</description>
     <dc:creator>e神楽 &lt;kagura2718@gmail.com&gt;</dc:creator>
     <dc:date>2026-12-29T10:09:35.00Z</dc:date>
-  </item>
-  <item rdf:about="https://kagura2718.github.io/Gitwee/jump/VQ/VQENhP_N7Q.htm">
-    <title>[モンハンNow] 2026-12-29 HR403 </title>
-    <link>https://kagura2718.github.io/Gitwee/jump/VQ/VQENhP_N7Q.htm</link>
-    <description>
-        日記,つぶやき,雑記帳,モンハンNow,モンハンNow</description>
-    <dc:creator>e神楽 &lt;kagura2718@gmail.com&gt;</dc:creator>
-    <dc:date>2026-12-29T06:28:08.00Z</dc:date>
-  </item>
-  <item rdf:about="https://kagura2718.github.io/Gitwee/jump/PO/POsTjw3Iwu.htm">
-    <title>[モンハンNow] 2026-12-28 レアミツネ 操虫棍    </title>
-    <link>https://kagura2718.github.io/Gitwee/jump/PO/POsTjw3Iwu.htm</link>
-    <description>
-        日記,つぶやき,雑記帳,モンハンNow,モンハンNow</description>
-    <dc:creator>e神楽 &lt;kagura2718@gmail.com&gt;</dc:creator>
-    <dc:date>2026-12-29T03:39:49.00Z</dc:date>
   </item>
 </rdf:RDF>
